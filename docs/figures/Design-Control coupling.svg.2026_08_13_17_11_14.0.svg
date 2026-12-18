@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="350mm"
+   height="170mm"
+   viewBox="0 0 350 170"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="Design-Control coupling.svg.2026_08_13_17_11_14.0.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="0.74386223"
+     inkscape:cx="545.12783"
+     inkscape:cy="465.81206"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="3829"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="505.71301"
+       y="-30.418827"
+       width="910.66364"
+       height="923.97186"
+       id="rect5" />
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-7" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-79" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-8" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.36831;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect1"
+       width="342.44046"
+       height="147.71948"
+       x="6.5188203"
+       y="13.162663"
+       ry="0" />
+    <rect
+       style="fill:#ff8c04;fill-opacity:0.325301;stroke:#ff8c04;stroke-width:1.294;stroke-linecap:square;stroke-miterlimit:0;stroke-dasharray:none;paint-order:markers fill stroke"
+       id="rect2"
+       width="118.35"
+       height="127.24265"
+       x="14.085893"
+       y="22.203802"
+       ry="17.060469" />
+    <rect
+       style="fill:#04b9ff;fill-opacity:0.409639;stroke:#04b9ff;stroke-width:1.29386;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect2-5"
+       width="118.35044"
+       height="127.24265"
+       x="222.67209"
+       y="22.151377"
+       ry="17.060469" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#04b9ff;stroke-width:1.01401;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect3-2-2"
+       width="109.86985"
+       height="20.841887"
+       x="227.36049"
+       y="119.28094"
+       ry="10.420943" />
+    <rect
+       style="fill:#04b9ff;fill-opacity:1;stroke:none;stroke-width:0.993935;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect3-7"
+       width="66.775856"
+       height="32.947788"
+       x="248.74879"
+       y="38.170849"
+       ry="0" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#04b9ff;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;marker-start:url(#Triangle-1);paint-order:markers fill stroke"
+       d="m 282.18298,115.16529 -0.009,-58.831145 z"
+       id="path3-6"
+       sodipodi:nodetypes="ccc" />
+    <rect
+       style="fill:#98e3ff;fill-opacity:1;stroke:none;stroke-width:1.02535;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect4-1"
+       width="58.662373"
+       height="23.653294"
+       x="253.02051"
+       y="80.072411" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="282.50479"
+       y="51.458549"
+       id="text5-4"><tspan
+         sodipodi:role="line"
+         id="tspan5-23"
+         style="stroke-width:1.2"
+         x="282.50479"
+         y="51.458549">RNN-based</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Italic';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#02596d;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="253.01392"
+       y="32.840557"
+       id="text5-8-2"><tspan
+         sodipodi:role="line"
+         id="tspan5-24-2"
+         style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold Italic';fill:#02596d;fill-opacity:1;stroke-width:1.2"
+         x="253.01392"
+         y="32.840557">Control stage</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Italic';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="174.22226"
+       y="28.195223"
+       id="text5-8-2-4"><tspan
+         sodipodi:role="line"
+         id="tspan5-24-2-8"
+         style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold Italic';fill:#000000;fill-opacity:1;stroke-width:1.2"
+         x="174.22226"
+         y="28.195223">Coupling</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="282.72034"
+       y="61.987831"
+       id="text5-2-1"><tspan
+         sodipodi:role="line"
+         id="tspan5-3-6"
+         style="stroke-width:1.2"
+         x="282.72034"
+         y="61.987831">surrogate</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#02596d;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="282.0972"
+       y="132.55962"
+       id="text5-9-8"><tspan
+         sodipodi:role="line"
+         id="tspan5-2-5"
+         style="fill:#02596d;fill-opacity:1;stroke-width:1.2"
+         x="282.0972"
+         y="132.55962">Reall-time system monitoring</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:57.4593;display:inline;fill:#02596d;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="77.984085"
+       y="77.170105"
+       id="text5-2-8-7"
+       transform="translate(203.82758,16.880916)"><tspan
+         x="77.984085"
+         y="77.170105"
+         id="tspan1">SoC Prediction
+</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#ff8c04;stroke-width:0.834633;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect3-2"
+       width="67.198997"
+       height="23.086733"
+       x="39.671722"
+       y="119.36693"
+       ry="11.543366" />
+    <rect
+       style="fill:#ff8c04;fill-opacity:1;stroke:none;stroke-width:0.993935;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect3"
+       width="66.775856"
+       height="32.947788"
+       x="40.163132"
+       y="38.223274"
+       ry="0" />
+    <path
+       style="fill:#ff8c04;fill-opacity:1;stroke:#ff8c04;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;marker-start:url(#Triangle);paint-order:markers fill stroke"
+       d="m 73.592714,115.21771 -0.0093,-58.831143 z"
+       id="path3"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:#ff8c04;fill-opacity:1;stroke:#ff8c04;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;marker-start:url(#Triangle-6);paint-order:markers fill stroke"
+       d="m 174.80121,52.07678 0.009,37.964517 z"
+       id="path3-61"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:#ff8c04;fill-opacity:1;stroke:#ff8c04;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       d="m 138.85644,97.089262 -42.503079,-0.29019 0.16715,-21.905028 -0.17012,21.890408 z"
+       id="path3-4"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:#ff8c04;fill-opacity:1;stroke:#ff8c04;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;marker-start:url(#Triangle);paint-order:markers fill stroke"
+       d="m 214.64961,131.80175 -100.88591,-0.44793 -0.0667,-20.00787 -32.911439,-0.20669 0.16715,-21.905053 -0.159551,21.908303 32.91625,0.18823 0.0666,20.02211 z"
+       id="path3-4-3"
+       sodipodi:nodetypes="ccccccccc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#ff8c04;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;marker-start:url(#Triangle-2);paint-order:markers fill stroke"
+       d="m 217.76081,47.127115 -116.28724,0.009 z"
+       id="path3-3"
+       sodipodi:nodetypes="ccc" />
+    <rect
+       style="fill:#ffd9ad;fill-opacity:1;stroke:none;stroke-width:1.05053;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect4"
+       width="42.227028"
+       height="21.242363"
+       x="51.726501"
+       y="79.946991" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="41.499123"
+       y="34.205338"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';stroke-width:1.2"
+         x="41.499123"
+         y="34.205338" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="73.917747"
+       y="51.510971"
+       id="text5"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         style="stroke-width:1.2"
+         x="73.917747"
+         y="51.510971">Physics-based</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Italic';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="44.428288"
+       y="32.892979"
+       id="text5-8"><tspan
+         sodipodi:role="line"
+         id="tspan5-24"
+         style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold Italic';fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="44.428288"
+         y="32.892979">Design stage</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="74.133293"
+       y="62.040253"
+       id="text5-2"><tspan
+         sodipodi:role="line"
+         id="tspan5-3"
+         style="stroke-width:1.2"
+         x="74.133293"
+         y="62.040253">dynamic model</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="73.510185"
+       y="133.67038"
+       id="text5-9"><tspan
+         sodipodi:role="line"
+         id="tspan5-2"
+         style="fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="73.510185"
+         y="133.67038">Selected design</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#ff8c04;stroke-width:0.834633;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect3-2-9"
+       width="67.198997"
+       height="23.086733"
+       x="142.55716"
+       y="60.216259"
+       ry="11.543366" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="176.39561"
+       y="74.519714"
+       id="text5-9-5"><tspan
+         sodipodi:role="line"
+         id="tspan5-2-4"
+         style="fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="176.39561"
+         y="74.519714">Sensitive ranges</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#ff8c04;stroke-width:0.779348;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect3-2-9-8"
+       width="58.451443"
+       height="23.142019"
+       x="146.14276"
+       y="120.57401"
+       ry="11.57101" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="175.58624"
+       y="131.20094"
+       id="text5-9-5-7"><tspan
+         sodipodi:role="line"
+         id="tspan5-2-4-4"
+         style="fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="175.58624"
+         y="131.20094">Applicability</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="175.85661"
+       y="138.99339"
+       id="text5-9-5-0"><tspan
+         sodipodi:role="line"
+         id="tspan5-2-4-2"
+         style="fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="175.85661"
+         y="138.99339">ranges</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:57.4593;display:inline;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="77.984085"
+       y="77.170105"
+       id="text5-2-8"
+       transform="translate(-4.7625002,12.170835)"><tspan
+         x="77.984085"
+         y="77.170105"
+         id="tspan2">Parametric
+</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="72.595406"
+       y="97.358276"
+       id="text6"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         style="fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="72.595406"
+         y="97.358276">study</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:90.1827;display:inline;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="77.984085"
+       y="77.170105"
+       id="text5-2-8-1"
+       transform="translate(96.714121,20.991436)"><tspan
+         x="77.984085"
+         y="77.170105"
+         id="tspan3">Sensitivity analysis
+</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:105.284;display:inline;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="179.02087"
+       y="96.497856"
+       id="text6-2"
+       transform="translate(-4.9490771,9.1518466)"><tspan
+         x="179.02087"
+         y="96.497856"
+         id="tspan7">on  controlled</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="173.58272"
+       y="113.14788"
+       id="text6-2-3"><tspan
+         sodipodi:role="line"
+         id="tspan6-7-2"
+         style="fill:#6d3c02;fill-opacity:1;stroke-width:1.2"
+         x="173.58272"
+         y="113.14788">variables</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8.46667px;line-height:0;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:186.342;display:inline;fill:#6d3c02;fill-opacity:1;stroke:none;stroke-width:1.2;stroke-linecap:square;stroke-miterlimit:0;stroke-opacity:1;paint-order:markers fill stroke"
+       x="177.72739"
+       y="38.357239"
+       id="text6-1"
+       transform="translate(-0.34579186,3.3572107)"><tspan
+         x="177.72739"
+         y="38.357239"
+         id="tspan8">Unbalanced training data</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text1"
+       style="font-size:32px;line-height:0;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);display:inline;fill:#ffffff;fill-opacity:1;stroke:#ff8c04;stroke-width:4.53543;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke" />
+  </g>
+</svg>

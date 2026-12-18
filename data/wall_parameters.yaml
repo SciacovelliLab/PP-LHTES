@@ -1,0 +1,4 @@
+# Pillow-plate wall thermophysical properties.
+# Load with: WallParameters.from_YAML("data/wall_parameters.yaml")
+
+k: 16.2

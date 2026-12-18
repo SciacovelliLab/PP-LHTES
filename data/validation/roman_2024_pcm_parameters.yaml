@@ -1,0 +1,11 @@
+# Roman et al. (2024) PCM material properties.
+# Load with: PCMParameters.from_YAML("data/validation/roman_2024_pcm_parameters.yaml")
+
+rho_s: 880.0
+rho_l: 770.0
+cp_s: 2000.0
+cp_l: 2000.0
+k_s: 0.2
+k_l: 0.2
+Tm: 308.15  # 35 deg C phase change
+Lh: 214000.0

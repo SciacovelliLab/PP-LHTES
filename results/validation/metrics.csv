@@ -1,0 +1,5 @@
+segment,quantity,MAE_numerical [C],MaxError_numerical [C],MAE_experimental [C]
+charge,T_htf_out,0.465,2.923,1.16
+charge,T_pcm,1.54,6.346,3.038
+discharge,T_htf_out,1.263,3.233,1.778
+discharge,T_pcm,2.386,8.18,2.554
