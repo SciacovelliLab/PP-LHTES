@@ -24,9 +24,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.63023255"
-     inkscape:cx="371.29152"
-     inkscape:cy="752.89669"
+     inkscape:zoom="0.44564171"
+     inkscape:cx="707.96784"
+     inkscape:cy="438.69323"
      inkscape:window-width="1920"
      inkscape:window-height="1094"
      inkscape:window-x="2717"
@@ -157,8 +157,8 @@
     </symbol>
   </defs>
   <rect
-     x="0"
-     y="0"
+     x="0.068401895"
+     y="0.00073820987"
      width="1600"
      height="1390"
      fill="#ffffff"
@@ -1010,18 +1010,18 @@
      id="text99">keeps the state after every accepted step → the histories</text>
   <!-- ===================== src/Surrogate/ ===================== -->
   <rect
-     x="30"
-     y="880"
-     width="1156"
-     height="434"
-     rx="12"
+     x="25.144423"
+     y="929.09271"
+     width="1156.1909"
+     height="336.5788"
+     rx="12.001981"
      fill="#e6f4f1"
      stroke="#00796b"
-     stroke-width="1.6"
+     stroke-width="1.40914"
      id="rect99" />
   <rect
-     x="30"
-     y="856"
+     x="25.239853"
+     y="905.18817"
      width="166"
      height="26"
      rx="6"
@@ -1034,16 +1034,17 @@
      width="16"
      height="12"
      style="color:#ffffff"
-     id="use100" />
+     id="use100"
+     transform="translate(-4.7601477,49.188193)" />
   <text
-     x="64"
-     y="874"
+     x="59.239853"
+     y="923.18817"
      class="tab-t"
      id="text100">src/Surrogate/</text>
   <!-- input_data_generation.py: the GRU input cycles -->
   <rect
-     x="46"
-     y="896"
+     x="41.239853"
+     y="945.18817"
      width="300"
      height="282"
      rx="8"
@@ -1057,26 +1058,27 @@
      width="11"
      height="13"
      style="color:#00796b"
-     id="use101" />
+     id="use101"
+     transform="translate(-4.7601477,49.188193)" />
   <text
-     x="80"
-     y="917"
+     x="75.239853"
+     y="966.18817"
      class="name"
      id="text101">input_data_generation.py</text>
   <circle
-     cx="328"
-     cy="912"
+     cx="323.23984"
+     cy="961.18817"
      r="10"
      class="badge-c"
      id="circle101" />
   <text
-     x="328"
-     y="916"
+     x="323.23984"
+     y="965.18817"
      class="badge-t"
      id="text102">1</text>
   <text
-     x="62"
-     y="941"
+     x="57.239853"
+     y="990.18817"
      id="text103"><tspan
        class="name"
        id="tspan102">generate_cycles()</tspan><tspan
@@ -1084,20 +1086,20 @@
        dx="8"
        id="tspan103">→ for every cycle:</tspan></text>
   <text
-     x="62"
-     y="959"
+     x="57.239853"
+     y="1008.1882"
      class="desc"
      id="text104">T_in(t), ṁ(t) and the initial T_pcm_0</text>
   <line
-     x1="62"
-     y1="973"
-     x2="330"
-     y2="973"
+     x1="57.239853"
+     y1="1022.1882"
+     x2="325.23984"
+     y2="1022.1882"
      stroke="#b2dfdb"
      id="line104" />
   <text
-     x="62"
-     y="995"
+     x="57.239853"
+     y="1044.1882"
      id="text105"><tspan
        class="section"
        id="tspan104">IN DISTRIBUTION</tspan><tspan
@@ -1105,38 +1107,38 @@
        dx="10"
        id="tspan105">train · val · test_id</tspan></text>
   <text
-     x="62"
-     y="1015"
+     x="57.239853"
+     y="1064.1882"
      class="code-xs"
      id="text106">id_step</text>
   <text
-     x="186"
-     y="1015"
+     x="181.23985"
+     y="1064.1882"
      class="desc"
      id="text107">long steps across T_m</text>
   <text
-     x="62"
-     y="1033"
+     x="57.239853"
+     y="1082.1882"
      class="code-xs"
      id="text108">id_non_uniform_step</text>
   <text
-     x="186"
-     y="1033"
+     x="181.23985"
+     y="1082.1882"
      class="desc"
      id="text109">random levels and dwells</text>
   <text
-     x="62"
-     y="1051"
+     x="57.239853"
+     y="1100.1882"
      class="code-xs"
      id="text110">id_sensitive</text>
   <text
-     x="186"
-     y="1051"
+     x="181.23985"
+     y="1100.1882"
      class="desc"
      id="text111">in the sensitive region</text>
   <text
-     x="62"
-     y="1079"
+     x="57.239853"
+     y="1128.1882"
      id="text112"><tspan
        class="section"
        id="tspan111">OUT OF DISTRIBUTION</tspan><tspan
@@ -1144,35 +1146,35 @@
        dx="10"
        id="tspan112">test_ood</tspan></text>
   <text
-     x="62"
-     y="1099"
+     x="57.239853"
+     y="1148.1882"
      class="code-xs"
      id="text113">ood_ramp</text>
   <text
-     x="186"
-     y="1099"
+     x="181.23985"
+     y="1148.1882"
      class="desc"
      id="text114">piecewise-linear ramps</text>
   <text
-     x="62"
-     y="1117"
+     x="57.239853"
+     y="1166.1882"
      class="code-xs"
      id="text115">ood_sine</text>
   <text
-     x="186"
-     y="1117"
+     x="181.23985"
+     y="1166.1882"
      class="desc"
      id="text116">sinusoid</text>
   <line
-     x1="62"
-     y1="1135"
-     x2="330"
-     y2="1135"
+     x1="57.239853"
+     y1="1184.1882"
+     x2="325.23984"
+     y2="1184.1882"
      stroke="#b2dfdb"
      id="line116" />
   <text
-     x="62"
-     y="1159"
+     x="57.239853"
+     y="1208.1882"
      id="text117"><tspan
        class="name"
        id="tspan116">Cycle</tspan><tspan
@@ -1181,8 +1183,8 @@
        id="tspan117">plain arrays; written by save_cycles()</tspan></text>
   <!-- the three plug-ins of training.py -->
   <rect
-     x="370"
-     y="896"
+     x="365.23984"
+     y="945.18817"
      width="340"
      height="110"
      rx="8"
@@ -1196,26 +1198,27 @@
      width="11"
      height="13"
      style="color:#00796b"
-     id="use117" />
+     id="use117"
+     transform="translate(-4.7601477,49.188193)" />
   <text
-     x="404"
-     y="917"
+     x="399.23984"
+     y="966.18817"
      class="name"
      id="text118">data_handling.py</text>
   <circle
-     cx="692"
-     cy="912"
+     cx="687.23987"
+     cy="961.18817"
      r="10"
      class="badge-c"
      id="circle118" />
   <text
-     x="692"
-     y="916"
+     x="687.23987"
+     y="965.18817"
      class="badge-t"
      id="text119">3</text>
   <text
-     x="386"
-     y="941"
+     x="381.23984"
+     y="990.18817"
      id="text120"><tspan
        class="name"
        id="tspan119">build_datasets()</tspan><tspan
@@ -1223,24 +1226,24 @@
        dx="8"
        id="tspan120">from read_splits() cycles</tspan></text>
   <text
-     x="386"
-     y="959"
+     x="381.23984"
+     y="1008.1882"
      class="desc"
      id="text121">→ inputs x, initial state x0 (t = 0), targets y</text>
   <text
-     x="386"
-     y="977"
+     x="381.23984"
+     y="1026.1882"
      class="desc"
      id="text122">z-scored with the train-split NormStats</text>
   <text
-     x="386"
-     y="995"
+     x="381.23984"
+     y="1044.1882"
      class="desc"
      font-style="italic"
      id="text123">derived columns, e.g. SoC from H (from the script)</text>
   <rect
-     x="370"
-     y="1016"
+     x="365.23984"
+     y="1065.1882"
      width="340"
      height="76"
      rx="8"
@@ -1254,36 +1257,37 @@
      width="11"
      height="13"
      style="color:#00796b"
-     id="use123" />
+     id="use123"
+     transform="translate(-4.7601477,49.188193)" />
   <text
-     x="404"
-     y="1037"
+     x="399.23984"
+     y="1086.1882"
      class="name"
      id="text124">gru_model.py</text>
   <circle
-     cx="692"
-     cy="1032"
+     cx="687.23987"
+     cy="1081.1882"
      r="10"
      class="badge-c"
      id="circle124" />
   <text
-     x="692"
-     y="1036"
+     x="687.23987"
+     y="1085.1882"
      class="badge-t"
      id="text125">3</text>
   <text
-     x="386"
-     y="1060"
+     x="381.23984"
+     y="1109.1882"
      class="name"
      id="text126">GRUSurrogate</text>
   <text
-     x="386"
-     y="1078"
+     x="381.23984"
+     y="1127.1882"
      class="desc"
      id="text127">h0 = tanh(W·x0 + b), GRU over x, linear layer → y</text>
   <rect
-     x="370"
-     y="1102"
+     x="365.23984"
+     y="1151.1882"
      width="340"
      height="76"
      rx="8"
@@ -1297,26 +1301,27 @@
      width="11"
      height="13"
      style="color:#00796b"
-     id="use127" />
+     id="use127"
+     transform="translate(-4.7601477,49.188193)" />
   <text
-     x="404"
-     y="1123"
+     x="399.23984"
+     y="1172.1882"
      class="name"
      id="text128">loss_function.py</text>
   <circle
-     cx="692"
-     cy="1118"
+     cx="687.23987"
+     cy="1167.1882"
      r="10"
      class="badge-c"
      id="circle128" />
   <text
-     x="692"
-     y="1122"
+     x="687.23987"
+     y="1171.1882"
      class="badge-t"
      id="text129">3</text>
   <text
-     x="386"
-     y="1146"
+     x="381.23984"
+     y="1195.1882"
      id="text130"><tspan
        class="name"
        id="tspan129">MSEWithMonotonicity</tspan><tspan
@@ -1324,14 +1329,14 @@
        dx="8"
        id="tspan130">MSE + λ · penalty:</tspan></text>
   <text
-     x="386"
-     y="1164"
+     x="381.23984"
+     y="1213.1882"
      class="desc"
      id="text131">SoC must rise while T_in &gt; T_m, fall while below</text>
   <!-- training.py: the generic trainer -->
   <rect
-     x="838"
-     y="896"
+     x="833.23987"
+     y="945.18817"
      width="332"
      height="282"
      rx="10"
@@ -1346,75 +1351,76 @@
      width="11"
      height="13"
      style="color:#00796b"
-     id="use131" />
+     id="use131"
+     transform="translate(-4.7601477,49.188193)" />
   <text
-     x="872"
-     y="917"
+     x="867.23987"
+     y="966.18817"
      class="name"
      id="text132">training.py</text>
   <circle
-     cx="1152"
-     cy="912"
+     cx="1147.2399"
+     cy="961.18817"
      r="10"
      class="badge-c"
      id="circle132" />
   <text
-     x="1152"
-     y="916"
+     x="1147.2399"
+     y="965.18817"
      class="badge-t"
      id="text133">3</text>
   <text
-     x="854"
-     y="940"
+     x="849.23987"
+     y="989.18817"
      class="desc teal"
      font-weight="600"
      font-style="italic"
      id="text134">generic: trains any model on any loss</text>
   <line
-     x1="852"
-     y1="954"
-     x2="1156"
-     y2="954"
+     x1="847.23987"
+     y1="1003.1882"
+     x2="1151.2399"
+     y2="1003.1882"
      stroke="#b2dfdb"
      id="line134" />
   <text
-     x="854"
-     y="978"
+     x="849.23987"
+     y="1027.1882"
      class="name"
      id="text135">TrainingConfig</text>
   <text
-     x="854"
-     y="997"
+     x="849.23987"
+     y="1046.1882"
      class="desc"
      id="text136">batch size, learning rate, epochs, patience, seed</text>
   <text
-     x="854"
-     y="1025"
+     x="849.23987"
+     y="1074.1882"
      class="name"
      id="text137">train()</text>
   <text
-     x="854"
-     y="1044"
+     x="849.23987"
+     y="1093.1882"
      class="desc"
      id="text138">Adam + early stopping on the validation loss</text>
   <text
-     x="854"
-     y="1063"
+     x="849.23987"
+     y="1112.1882"
      class="desc"
      id="text139">→ best model saved as a .pt checkpoint</text>
   <text
-     x="854"
-     y="1091"
+     x="849.23987"
+     y="1140.1882"
      class="name"
      id="text140">load_model · predict</text>
   <text
-     x="854"
-     y="1110"
+     x="849.23987"
+     y="1159.1882"
      class="desc"
      id="text141">reload the checkpoint, predict every cycle</text>
   <text
-     x="854"
-     y="1129"
+     x="849.23987"
+     y="1178.1882"
      class="desc"
      id="text142">in physical units → predictions, references</text>
   <!-- other files -->
@@ -1425,10 +1431,11 @@
      width="11"
      height="13"
      style="color:#00796b"
-     id="use143" />
+     id="use143"
+     transform="translate(-0.79335796,-49.188192)" />
   <text
-     x="66"
-     y="1300"
+     x="65.206642"
+     y="1250.8119"
      id="text144"><tspan
        class="name"
        id="tspan143">__init__.py</tspan><tspan
@@ -1766,7 +1773,7 @@
      text-anchor="middle"
      id="text169">(histories)</text>
   <path
-     d="M 650,740 V 878.53627"
+     d="M 650,740 V 926.78131"
      stroke="#e65100"
      stroke-width="2.4"
      fill="none"
@@ -1774,14 +1781,14 @@
      id="path169"
      sodipodi:nodetypes="cc" />
   <text
-     x="671.5368"
-     y="770.87805"
+     x="678.26868"
+     y="858.39227"
      class="flow"
      fill="#e65100"
      id="text170">simulated cycles</text>
   <text
-     x="658.07306"
-     y="788"
+     x="664.80493"
+     y="875.51422"
      class="flow"
      fill="#e65100"
      id="text171">= GRU training data</text>
@@ -1794,13 +1801,13 @@
      id="path171"
      sodipodi:nodetypes="cccc" />
   <text
-     x="972"
-     y="772"
+     x="1077.9133"
+     y="866.80627"
      class="flow"
      fill="#e65100"
      id="text172">SimulationResult</text>
   <path
-     d="M 262,880.29231 V 809.21977"
+     d="M 262,929.09833 V 809.21977"
      stroke="#00796b"
      stroke-width="2.4"
      fill="none"
@@ -1808,76 +1815,76 @@
      id="path173"
      sodipodi:nodetypes="cc" />
   <text
-     x="274"
-     y="861.85382"
+     x="277.09369"
+     y="891.96838"
      class="flow"
      fill="#00796b"
      id="text174">=T_in(t), ṁ(t), T_pcm_0 per cycle</text>
   <text
-     x="272.88977"
-     y="845.66742"
+     x="275.98346"
+     y="875.78198"
      class="flow"
      fill="#00796b"
      id="text174-9"
      style="font-style:italic;font-weight:600;font-size:12.5px">inlet conditions (arrays)</text>
   <!-- plug-ins → training.py -->
   <path
-     d="M710,951 L834,951"
+     d="m 705.23985,1000.1882 h 124"
      stroke="#00796b"
      stroke-width="2.2"
      fill="none"
      marker-end="url(#a-teal)"
      id="path174" />
   <text
-     x="772"
-     y="943"
+     x="767.23987"
+     y="992.18817"
      class="flow"
      fill="#00796b"
      text-anchor="middle"
      id="text175">datasets</text>
   <text
-     x="772"
-     y="967"
+     x="767.23987"
+     y="1016.1882"
      class="iface"
      text-anchor="middle"
      id="text176">items (x, x0, y)</text>
   <path
-     d="M710,1054 L834,1054"
+     d="m 705.23985,1103.1882 h 124"
      stroke="#00796b"
      stroke-width="2.2"
      fill="none"
      marker-end="url(#a-teal)"
      id="path176" />
   <text
-     x="772"
-     y="1046"
+     x="767.23987"
+     y="1095.1882"
      class="flow"
      fill="#00796b"
      text-anchor="middle"
      id="text177">model class</text>
   <text
-     x="772"
-     y="1070"
+     x="767.23987"
+     y="1119.1882"
      class="iface"
      text-anchor="middle"
      id="text178">model(x, x0) → y</text>
   <path
-     d="M710,1140 L834,1140"
+     d="m 705.23985,1189.1882 h 124"
      stroke="#00796b"
      stroke-width="2.2"
      fill="none"
      marker-end="url(#a-teal)"
      id="path178" />
   <text
-     x="772"
-     y="1132"
+     x="767.23987"
+     y="1181.1882"
      class="flow"
      fill="#00796b"
      text-anchor="middle"
      id="text179">loss function</text>
   <text
-     x="772"
-     y="1156"
+     x="767.23987"
+     y="1205.1882"
      class="iface"
      text-anchor="middle"
      id="text180">loss_fn(pred, y, x)</text>
@@ -1911,15 +1918,15 @@
      text-anchor="middle"
      id="text183">(metrics, CSV)</text>
   <text
-     x="1032"
-     y="787.80286"
+     x="1137.9133"
+     y="882.60913"
      class="flow-sub"
      text-anchor="middle"
      id="text183-8"
      style="font-style:italic;font-size:11.5px;fill:#7b8794">(arrays → CSV, figures)</text>
   <text
-     x="718.11749"
-     y="803.12738"
+     x="724.84937"
+     y="890.6416"
      class="flow-sub"
      text-anchor="middle"
      id="text183-8-2"
