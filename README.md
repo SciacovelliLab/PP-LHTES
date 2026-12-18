@@ -13,7 +13,7 @@ This repository is part of the publication
 </p>
 
 The storage is a bundle of pillow plates in a tank filled with phase change
-material (PCM) (paraffin RT80-HC). The heat transfer fluid (HTF) (pressirized water) flows inside the plates.
+material (PCM) (paraffin RT80-HC). The heat transfer fluid (HTF) (pressurized water) flows inside the plates.
 
 <p align="center">
   <img src="docs/figures/design_control_coupling.png" alt="Coupling of the design stage (physics-based dynamic model) and the control stage (RNN-based surrogate)" width="90%">
@@ -93,7 +93,7 @@ Activate the environment once per terminal and use plain `python`:
 ```powershell
 .venv\Scripts\Activate.ps1
 python -m examples.simple_pcm_simulation
-pythin -m examples.simple_soc_estimation
+python -m examples.simple_soc_estimation
 ```
 
 The outputs are written to `results/temporary/`. More detail on both examples
