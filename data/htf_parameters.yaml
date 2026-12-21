@@ -1,0 +1,7 @@
+# Generic water HTF thermophysical properties.
+# Load with: HTFParameters.from_YAML("data/htf_parameters.yaml")
+
+cp: 4196.5
+rho: 971.84
+k: 0.66705
+mu: 0.00035

@@ -1,0 +1,11 @@
+# Generic RT-80HC PCM material properties.
+# Load with: PCMParameters.from_YAML("data/pcm_generic.yaml")
+
+rho_s: 900.0
+rho_l: 800.0
+cp_s: 2200.0
+cp_l: 2200.0
+k_s: 0.2
+k_l: 0.2
+Tm: 353.15  # 80 deg C phase change
+Lh: 220000.0

@@ -1,0 +1,1537 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1200"
+   height="686"
+   viewBox="0 0 1200 686"
+   font-family="Segoe UI, Helvetica, Arial, sans-serif"
+   version="1.1"
+   id="svg167"
+   sodipodi:docname="overview.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   inkscape:export-filename="overview.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview167"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.83801431"
+     inkscape:cx="409.89754"
+     inkscape:cy="366.93884"
+     inkscape:window-width="1920"
+     inkscape:window-height="1094"
+     inkscape:window-x="2717"
+     inkscape:window-y="2256"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g157" />
+  <style
+     id="style1">
+    .title { font-size: 24px; font-weight: 700; fill: #1f2933; }
+    .subtitle { font-size: 13.5px; fill: #52606d; }
+    .col-title { font-size: 18px; font-weight: 700; }
+    .col-note { font-size: 12.5px; fill: #52606d; font-family: Consolas, Menlo, monospace; }
+    .section { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #8a96a3; }
+    .name { font-family: Consolas, Menlo, monospace; font-size: 12.5px; font-weight: 700; fill: #1f2933; }
+    .desc { font-size: 12px; fill: #52606d; }
+    .body { font-size: 12.5px; fill: #37474f; }
+    .lbl { font-size: 12px; font-weight: 600; font-style: italic; }
+    .mid { text-anchor: middle; }
+    .folder { font-family: Consolas, Menlo, monospace; font-size: 19px; font-weight: 700; fill: #263238; }
+    .subfolder { font-family: Consolas, Menlo, monospace; font-size: 15px; font-weight: 700; }
+    .serif { font-family: 'Times New Roman', serif; font-style: italic; }
+  </style>
+  <defs
+     id="defs7">
+    <marker
+       id="a-grey"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#546e7a"
+         id="path1" />
+    </marker>
+    <marker
+       id="a-orange"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#e65100"
+         id="path2" />
+    </marker>
+    <marker
+       id="a-blue"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#1565c0"
+         id="path3" />
+    </marker>
+    <marker
+       id="a-small"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto-start-reverse">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#37474f"
+         id="path4" />
+    </marker>
+    <marker
+       id="a-htf"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#db4700"
+         id="path5" />
+    </marker>
+    <marker
+       id="a-tiny"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="4"
+       markerHeight="4"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#db4700"
+         id="path6" />
+    </marker>
+    <marker
+       id="a-nn"
+       viewBox="0 0 10 10"
+       refX="6"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#004180"
+         id="path7" />
+    </marker>
+    <marker
+       id="a-nn-4"
+       viewBox="0 0 10 10"
+       refX="6"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#004180"
+         id="path7-5" />
+    </marker>
+    <marker
+       id="a-nn-4-3"
+       viewBox="0 0 10 10"
+       refX="6"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#004180"
+         id="path7-5-2" />
+    </marker>
+    <marker
+       id="a-nn-4-7"
+       viewBox="0 0 10 10"
+       refX="6"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#004180"
+         id="path7-5-6" />
+    </marker>
+    <marker
+       id="a-nn-4-9"
+       viewBox="0 0 10 10"
+       refX="6"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#004180"
+         id="path7-5-5" />
+    </marker>
+    <marker
+       id="a-nn-4-4"
+       viewBox="0 0 10 10"
+       refX="6"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#004180"
+         id="path7-5-1" />
+    </marker>
+  </defs>
+  <rect
+     x="0"
+     y="0"
+     width="1200"
+     height="686"
+     fill="#ffffff"
+     id="rect7" />
+  <!-- ============ Title ============ -->
+  <text
+     x="30"
+     y="40"
+     class="title"
+     id="text7">PP-LHTES-Design-Control: overview</text>
+  <text
+     x="30"
+     y="64"
+     class="subtitle"
+     id="text8">A physics-based dynamic model of a pillow-plate latent heat storage for <tspan
+   font-weight="700"
+   fill="#e65100"
+   id="tspan7">design</tspan>, and a neural-network surrogate for state estimation and <tspan
+   font-weight="700"
+   fill="#1565c0"
+   id="tspan8">control</tspan>.</text>
+  <!-- ============ main/ : studies ============ -->
+  <rect
+     x="16"
+     y="78"
+     width="1168"
+     height="168"
+     rx="12"
+     fill="#f7f9fa"
+     stroke="#90a4ae"
+     stroke-width="1.4"
+     id="rect8" />
+  <text
+     x="30"
+     y="99"
+     id="text10"><tspan
+       class="folder"
+       id="tspan9">main/</tspan><tspan
+       class="section"
+       dx="12"
+       id="tspan10">STUDIES</tspan></text>
+  <text
+     x="1170"
+     y="99"
+     class="desc"
+     text-anchor="end"
+     id="text11">all scripts write to <tspan
+   class="folder"
+   font-size="16"
+   id="tspan11">results/</tspan></text>
+  <rect
+     x="30"
+     y="106"
+     width="540"
+     height="128"
+     rx="10"
+     fill="#fff4e5"
+     stroke="#e65100"
+     stroke-width="1.8"
+     id="rect11" />
+  <text
+     x="48"
+     y="133"
+     class="col-title"
+     fill="#e65100"
+     id="text12">Design studies</text>
+  <text
+     x="48"
+     y="164"
+     class="name"
+     id="text13">validation.py</text>
+  <text
+     x="48"
+     y="180"
+     class="desc"
+     id="text14">model vs. experiments</text>
+  <text
+     x="300"
+     y="164"
+     class="name"
+     id="text15">mesh_independence_study.py</text>
+  <text
+     x="300"
+     y="180"
+     class="desc"
+     id="text16">grid and time step</text>
+  <text
+     x="48"
+     y="208"
+     class="name"
+     id="text17">control_variables_study.py</text>
+  <text
+     x="48"
+     y="224"
+     class="desc"
+     id="text18">inlet temperature, mass flow</text>
+  <text
+     x="300"
+     y="208"
+     class="name"
+     id="text19">geometry_parameters_study.py</text>
+  <text
+     x="300"
+     y="224"
+     class="desc"
+     id="text20">plate length, height, PCM thickness</text>
+  <rect
+     x="630"
+     y="106"
+     width="540"
+     height="128"
+     rx="10"
+     fill="#eaf3fc"
+     stroke="#1565c0"
+     stroke-width="1.8"
+     id="rect20" />
+  <text
+     x="648"
+     y="133"
+     class="col-title"
+     fill="#1565c0"
+     id="text21">State estimation</text>
+  <text
+     x="648"
+     y="164"
+     class="name"
+     id="text22">training_data_generation.py</text>
+  <text
+     x="648"
+     y="180"
+     class="desc"
+     id="text23">simulated cycles</text>
+  <text
+     x="900"
+     y="164"
+     class="name"
+     id="text24">surrogate_training.py</text>
+  <text
+     x="900"
+     y="180"
+     class="desc"
+     id="text25">train the GRU</text>
+  <text
+     x="648"
+     y="208"
+     class="name"
+     id="text26">soc_estimator_testing.py</text>
+  <text
+     x="648"
+     y="224"
+     class="desc"
+     id="text27">SoC estimation accuracy</text>
+  <text
+     x="900"
+     y="208"
+     class="name"
+     id="text28">geometry_generalization_study.py</text>
+  <text
+     x="900"
+     y="224"
+     class="desc"
+     id="text29">unseen plate geometries</text>
+  <!-- ============ src/ : models ============ -->
+  <rect
+     x="16"
+     y="268"
+     width="1168"
+     height="318"
+     rx="12"
+     fill="#f7f9fa"
+     stroke="#90a4ae"
+     stroke-width="1.4"
+     id="rect29" />
+  <text
+     x="30"
+     y="294"
+     id="text30"><tspan
+       class="folder"
+       id="tspan29">src/</tspan><tspan
+       class="section"
+       dx="12"
+       id="tspan30">MODELS</tspan></text>
+  <rect
+     x="635.04205"
+     y="278.16992"
+     width="540"
+     height="262"
+     rx="10"
+     fill="#eaf3fc"
+     stroke="#1565c0"
+     stroke-width="2"
+     id="rect118"
+     style="display:inline"
+     transform="translate(0,30)" />
+  <g
+     transform="translate(0,30)"
+     id="g157"
+     style="display:inline">
+    <!-- Physics-based model -->
+    <rect
+       x="30"
+       y="282"
+       width="540"
+       height="262"
+       rx="10"
+       fill="#fff4e5"
+       stroke="#e65100"
+       stroke-width="2"
+       id="rect30" />
+    <text
+       x="48"
+       y="309"
+       id="text32"><tspan
+         class="col-title"
+         fill="#e65100"
+         id="tspan31">Physics-based dynamic model</tspan><tspan
+         class="subfolder"
+         dx="12"
+         fill="#bf360c"
+         id="tspan32">PhysicsModel/</tspan></text>
+    <!-- one HTF/PCM channel, discretized (from the pillow-plate schematic) -->
+    <g
+       id="g114">
+      <text
+         x="300"
+         y="338"
+         class="serif mid"
+         font-size="14px"
+         fill="#37474f"
+         id="text33">L<tspan
+   font-size="10px"
+   dy="3"
+   id="tspan33">PP</tspan></text>
+      <line
+         x1="132"
+         y1="344"
+         x2="468"
+         y2="344"
+         stroke="#37474f"
+         stroke-width="1.1"
+         marker-start="url(#a-small)"
+         marker-end="url(#a-small)"
+         id="line33" />
+      <!-- layers -->
+      <rect
+         x="130"
+         y="352"
+         width="340"
+         height="30"
+         fill="#ffc997"
+         stroke="#ff9739"
+         stroke-width="0.8"
+         id="rect33" />
+      <rect
+         x="130"
+         y="382"
+         width="340"
+         height="92"
+         fill="#d7f8fb"
+         stroke="#9beef5"
+         stroke-width="0.8"
+         id="rect34" />
+      <!-- grid: 12 cells along x, 4 PCM cells in y -->
+      <g
+         stroke="#7fbfc7"
+         stroke-width="0.6"
+         stroke-dasharray="2, 2"
+         id="g47">
+        <line
+           x1="158.3"
+           y1="352"
+           x2="158.3"
+           y2="474"
+           id="line34" />
+        <line
+           x1="186.7"
+           y1="352"
+           x2="186.7"
+           y2="474"
+           id="line35" />
+        <line
+           x1="215"
+           y1="352"
+           x2="215"
+           y2="474"
+           id="line36" />
+        <line
+           x1="243.3"
+           y1="352"
+           x2="243.3"
+           y2="474"
+           id="line37" />
+        <line
+           x1="271.70001"
+           y1="352"
+           x2="271.70001"
+           y2="474"
+           id="line38" />
+        <line
+           x1="300"
+           y1="352"
+           x2="300"
+           y2="474"
+           id="line39" />
+        <line
+           x1="328.29999"
+           y1="352"
+           x2="328.29999"
+           y2="474"
+           id="line40" />
+        <line
+           x1="356.70001"
+           y1="352"
+           x2="356.70001"
+           y2="474"
+           id="line41" />
+        <line
+           x1="385"
+           y1="352"
+           x2="385"
+           y2="474"
+           id="line42" />
+        <line
+           x1="413.29999"
+           y1="352"
+           x2="413.29999"
+           y2="474"
+           id="line43" />
+        <line
+           x1="441.70001"
+           y1="352"
+           x2="441.70001"
+           y2="474"
+           id="line44" />
+        <line
+           x1="130"
+           y1="405"
+           x2="470"
+           y2="405"
+           id="line45" />
+        <line
+           x1="130"
+           y1="428"
+           x2="470"
+           y2="428"
+           id="line46" />
+        <line
+           x1="130"
+           y1="451"
+           x2="470"
+           y2="451"
+           id="line47" />
+      </g>
+      <line
+         x1="130"
+         y1="382"
+         x2="470"
+         y2="382"
+         stroke="#ff9739"
+         stroke-width="1.4"
+         id="line48" />
+      <!-- heat flux HTF -> PCM in every cell -->
+      <g
+         stroke="#db4700"
+         stroke-width="1"
+         marker-end="url(#a-tiny)"
+         id="g60">
+        <line
+           x1="144.2"
+           y1="360"
+           x2="144.2"
+           y2="378"
+           id="line49" />
+        <line
+           x1="172.5"
+           y1="360"
+           x2="172.5"
+           y2="378"
+           id="line50" />
+        <line
+           x1="200.8"
+           y1="360"
+           x2="200.8"
+           y2="378"
+           id="line51" />
+        <line
+           x1="229.2"
+           y1="360"
+           x2="229.2"
+           y2="378"
+           id="line52" />
+        <line
+           x1="257.5"
+           y1="360"
+           x2="257.5"
+           y2="378"
+           id="line53" />
+        <line
+           x1="285.79999"
+           y1="360"
+           x2="285.79999"
+           y2="378"
+           id="line54" />
+        <line
+           x1="314.20001"
+           y1="360"
+           x2="314.20001"
+           y2="378"
+           id="line55" />
+        <line
+           x1="342.5"
+           y1="360"
+           x2="342.5"
+           y2="378"
+           id="line56" />
+        <line
+           x1="370.79999"
+           y1="360"
+           x2="370.79999"
+           y2="378"
+           id="line57" />
+        <line
+           x1="399.20001"
+           y1="360"
+           x2="399.20001"
+           y2="378"
+           id="line58" />
+        <line
+           x1="427.5"
+           y1="360"
+           x2="427.5"
+           y2="378"
+           id="line59" />
+        <line
+           x1="455.79999"
+           y1="360"
+           x2="455.79999"
+           y2="378"
+           id="line60" />
+      </g>
+      <!-- PCM cell centres -->
+      <g
+         fill="#15a9d9"
+         id="g107">
+        <circle
+           cx="144.2"
+           cy="393.5"
+           r="1.6"
+           id="circle60" />
+        <circle
+           cx="172.5"
+           cy="393.5"
+           r="1.6"
+           id="circle61" />
+        <circle
+           cx="200.8"
+           cy="393.5"
+           r="1.6"
+           id="circle62" />
+        <circle
+           cx="229.2"
+           cy="393.5"
+           r="1.6"
+           id="circle63" />
+        <circle
+           cx="257.5"
+           cy="393.5"
+           r="1.6"
+           id="circle64" />
+        <circle
+           cx="285.79999"
+           cy="393.5"
+           r="1.6"
+           id="circle65" />
+        <circle
+           cx="314.20001"
+           cy="393.5"
+           r="1.6"
+           id="circle66" />
+        <circle
+           cx="342.5"
+           cy="393.5"
+           r="1.6"
+           id="circle67" />
+        <circle
+           cx="370.79999"
+           cy="393.5"
+           r="1.6"
+           id="circle68" />
+        <circle
+           cx="399.20001"
+           cy="393.5"
+           r="1.6"
+           id="circle69" />
+        <circle
+           cx="427.5"
+           cy="393.5"
+           r="1.6"
+           id="circle70" />
+        <circle
+           cx="455.79999"
+           cy="393.5"
+           r="1.6"
+           id="circle71" />
+        <circle
+           cx="144.2"
+           cy="416.5"
+           r="1.6"
+           id="circle72" />
+        <circle
+           cx="172.5"
+           cy="416.5"
+           r="1.6"
+           id="circle73" />
+        <circle
+           cx="200.8"
+           cy="416.5"
+           r="1.6"
+           id="circle74" />
+        <circle
+           cx="229.2"
+           cy="416.5"
+           r="1.6"
+           id="circle75" />
+        <circle
+           cx="257.5"
+           cy="416.5"
+           r="1.6"
+           id="circle76" />
+        <circle
+           cx="285.79999"
+           cy="416.5"
+           r="1.6"
+           id="circle77" />
+        <circle
+           cx="314.20001"
+           cy="416.5"
+           r="1.6"
+           id="circle78" />
+        <circle
+           cx="342.5"
+           cy="416.5"
+           r="1.6"
+           id="circle79" />
+        <circle
+           cx="370.79999"
+           cy="416.5"
+           r="1.6"
+           id="circle80" />
+        <circle
+           cx="399.20001"
+           cy="416.5"
+           r="1.6"
+           id="circle81" />
+        <circle
+           cx="427.5"
+           cy="416.5"
+           r="1.6"
+           id="circle82" />
+        <circle
+           cx="455.79999"
+           cy="416.5"
+           r="1.6"
+           id="circle83" />
+        <circle
+           cx="144.2"
+           cy="439.5"
+           r="1.6"
+           id="circle84" />
+        <circle
+           cx="172.5"
+           cy="439.5"
+           r="1.6"
+           id="circle85" />
+        <circle
+           cx="200.8"
+           cy="439.5"
+           r="1.6"
+           id="circle86" />
+        <circle
+           cx="229.2"
+           cy="439.5"
+           r="1.6"
+           id="circle87" />
+        <circle
+           cx="257.5"
+           cy="439.5"
+           r="1.6"
+           id="circle88" />
+        <circle
+           cx="285.79999"
+           cy="439.5"
+           r="1.6"
+           id="circle89" />
+        <circle
+           cx="314.20001"
+           cy="439.5"
+           r="1.6"
+           id="circle90" />
+        <circle
+           cx="342.5"
+           cy="439.5"
+           r="1.6"
+           id="circle91" />
+        <circle
+           cx="370.79999"
+           cy="439.5"
+           r="1.6"
+           id="circle92" />
+        <circle
+           cx="399.20001"
+           cy="439.5"
+           r="1.6"
+           id="circle93" />
+        <circle
+           cx="427.5"
+           cy="439.5"
+           r="1.6"
+           id="circle94" />
+        <circle
+           cx="455.79999"
+           cy="439.5"
+           r="1.6"
+           id="circle95" />
+        <circle
+           cx="144.2"
+           cy="462.5"
+           r="1.6"
+           id="circle96" />
+        <circle
+           cx="172.5"
+           cy="462.5"
+           r="1.6"
+           id="circle97" />
+        <circle
+           cx="200.8"
+           cy="462.5"
+           r="1.6"
+           id="circle98" />
+        <circle
+           cx="229.2"
+           cy="462.5"
+           r="1.6"
+           id="circle99" />
+        <circle
+           cx="257.5"
+           cy="462.5"
+           r="1.6"
+           id="circle100" />
+        <circle
+           cx="285.79999"
+           cy="462.5"
+           r="1.6"
+           id="circle101" />
+        <circle
+           cx="314.20001"
+           cy="462.5"
+           r="1.6"
+           id="circle102" />
+        <circle
+           cx="342.5"
+           cy="462.5"
+           r="1.6"
+           id="circle103" />
+        <circle
+           cx="370.79999"
+           cy="462.5"
+           r="1.6"
+           id="circle104" />
+        <circle
+           cx="399.20001"
+           cy="462.5"
+           r="1.6"
+           id="circle105" />
+        <circle
+           cx="427.5"
+           cy="462.5"
+           r="1.6"
+           id="circle106" />
+        <circle
+           cx="455.79999"
+           cy="462.5"
+           r="1.6"
+           id="circle107" />
+      </g>
+      <rect
+         x="130"
+         y="352"
+         width="340"
+         height="122"
+         fill="none"
+         stroke="#1f2933"
+         stroke-width="1.2"
+         id="rect107" />
+      <!-- HTF in / out -->
+      <line
+         x1="78"
+         y1="367"
+         x2="126"
+         y2="367"
+         stroke="#db4700"
+         stroke-width="2"
+         marker-end="url(#a-htf)"
+         id="line107" />
+      <text
+         x="78"
+         y="360"
+         font-size="12px"
+         font-weight="700"
+         fill="#db4700"
+         id="text107">HTF</text>
+      <line
+         x1="474"
+         y1="367"
+         x2="516"
+         y2="367"
+         stroke="#db4700"
+         stroke-width="2"
+         marker-end="url(#a-htf)"
+         id="line108" />
+      <text
+         x="476"
+         y="360"
+         font-size="11px"
+         fill="#db4700"
+         id="text108">T<tspan
+   font-size="8px"
+   dy="2"
+   id="tspan108">out</tspan></text>
+      <!-- PCM label and half-thickness -->
+      <text
+         x="78"
+         y="432"
+         font-size="12px"
+         font-weight="700"
+         fill="#15a9d9"
+         id="text109">PCM</text>
+      <line
+         x1="474"
+         y1="382"
+         x2="492"
+         y2="382"
+         stroke="#37474f"
+         stroke-width="0.8"
+         id="line109" />
+      <line
+         x1="474"
+         y1="474"
+         x2="492"
+         y2="474"
+         stroke="#37474f"
+         stroke-width="0.8"
+         id="line110" />
+      <line
+         x1="486"
+         y1="384"
+         x2="486"
+         y2="472"
+         stroke="#37474f"
+         stroke-width="1"
+         marker-start="url(#a-small)"
+         marker-end="url(#a-small)"
+         id="line111" />
+      <text
+         x="494"
+         y="432"
+         class="serif"
+         font-size="14px"
+         fill="#37474f"
+         id="text112">δ<tspan
+   font-size="10px"
+   dy="3"
+   id="tspan111">PCM</tspan><tspan
+   dy="-3"
+   id="tspan112">/2</tspan></text>
+      <!-- axes -->
+      <line
+         x1="58.061501"
+         y1="327.9631"
+         x2="82.061501"
+         y2="327.9631"
+         stroke="#37474f"
+         stroke-width="1.1"
+         marker-end="url(#a-small)"
+         id="line112" />
+      <line
+         x1="58.061501"
+         y1="327.9631"
+         x2="58.061501"
+         y2="351.9631"
+         stroke="#37474f"
+         stroke-width="1.1"
+         marker-end="url(#a-small)"
+         id="line113" />
+      <text
+         x="86.061501"
+         y="331.9631"
+         class="serif"
+         font-size="13px"
+         fill="#37474f"
+         id="text113">x</text>
+      <text
+         x="54.061501"
+         y="365.9631"
+         class="serif"
+         font-size="13px"
+         fill="#37474f"
+         id="text114">y</text>
+    </g>
+    <text
+       x="48"
+       y="510"
+       class="body"
+       id="text115">HTF explicit along x · PCM enthalpy method, implicit in y</text>
+    <text
+       x="48"
+       y="530"
+       class="desc"
+       id="text116">outputs: H<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan168">pcm</tspan>(t), T<tspan
+   font-size="9px"
+   dy="2 0 0 -2"
+   id="tspan115">out(t), melt fraction(t), SoC(t)</tspan></text>
+    <!-- physics -> surrogate -->
+    <line
+       x1="570"
+       y1="413"
+       x2="628"
+       y2="413"
+       stroke="#546e7a"
+       stroke-width="2.4"
+       marker-end="url(#a-grey)"
+       id="line116" />
+    <text
+       x="599"
+       y="400"
+       class="lbl mid"
+       fill="#546e7a"
+       id="text117">training</text>
+    <text
+       x="599"
+       y="432"
+       class="lbl mid"
+       fill="#546e7a"
+       id="text118">data</text>
+    <!-- Surrogate -->
+    <text
+       x="648"
+       y="309"
+       id="text119"><tspan
+         class="col-title"
+         fill="#1565c0"
+         id="tspan118">Neural-network surrogate</tspan><tspan
+         class="subfolder"
+         dx="12"
+         fill="#0d47a1"
+         id="tspan119">Surrogate/</tspan></text>
+    <!-- GRU network (from the GRU architecture figure) -->
+    <g
+       id="g156">
+      <!-- connections -->
+      <g
+         stroke="#005bb1"
+         stroke-width="0.9"
+         id="g139">
+        <line
+           x1="757"
+           y1="355"
+           x2="826"
+           y2="355"
+           id="line119" />
+        <line
+           x1="757"
+           y1="355"
+           x2="826"
+           y2="413"
+           id="line120" />
+        <line
+           x1="757"
+           y1="355"
+           x2="826"
+           y2="471"
+           id="line121" />
+        <line
+           x1="757"
+           y1="413"
+           x2="826"
+           y2="355"
+           id="line122" />
+        <line
+           x1="757"
+           y1="413"
+           x2="826"
+           y2="413"
+           id="line123" />
+        <line
+           x1="757"
+           y1="413"
+           x2="826"
+           y2="471"
+           id="line124" />
+        <line
+           x1="757"
+           y1="471"
+           x2="826"
+           y2="355"
+           id="line125" />
+        <line
+           x1="757"
+           y1="471"
+           x2="826"
+           y2="413"
+           id="line126" />
+        <line
+           x1="757"
+           y1="471"
+           x2="826"
+           y2="471"
+           id="line127" />
+        <line
+           x1="840"
+           y1="355"
+           x2="926"
+           y2="355"
+           id="line128" />
+        <line
+           x1="840"
+           y1="355"
+           x2="926"
+           y2="413"
+           id="line129" />
+        <line
+           x1="840"
+           y1="355"
+           x2="926"
+           y2="471"
+           id="line130" />
+        <line
+           x1="840"
+           y1="413"
+           x2="926"
+           y2="355"
+           id="line131" />
+        <line
+           x1="840"
+           y1="413"
+           x2="926"
+           y2="413"
+           id="line132" />
+        <line
+           x1="840"
+           y1="413"
+           x2="926"
+           y2="471"
+           id="line133" />
+        <line
+           x1="840"
+           y1="471"
+           x2="926"
+           y2="355"
+           id="line134" />
+        <line
+           x1="840"
+           y1="471"
+           x2="926"
+           y2="413"
+           id="line135" />
+        <line
+           x1="840"
+           y1="471"
+           x2="926"
+           y2="471"
+           id="line136" />
+        <line
+           x1="940"
+           y1="355"
+           x2="1012"
+           y2="413"
+           id="line137" />
+        <line
+           x1="940"
+           y1="413"
+           x2="1012"
+           y2="413"
+           id="line138" />
+        <line
+           x1="940"
+           y1="471"
+           x2="1012"
+           y2="413"
+           id="line139" />
+      </g>
+      <!-- inputs -->
+      <g
+         fill="#9fdbfa"
+         stroke="#005bb1"
+         stroke-width="1"
+         id="g141">
+        <ellipse
+           cx="712"
+           cy="355"
+           rx="45"
+           ry="17"
+           id="ellipse139" />
+        <ellipse
+           cx="712"
+           cy="413"
+           rx="45"
+           ry="17"
+           id="ellipse140" />
+        <ellipse
+           cx="712"
+           cy="471"
+           rx="45"
+           ry="17"
+           id="ellipse141" />
+      </g>
+      <g
+         font-family="'Times New Roman', serif"
+         font-style="italic"
+         font-size="14px"
+         fill="#004180"
+         text-anchor="middle"
+         id="g145">
+        <text
+           x="712"
+           y="360"
+           id="text142">T<tspan
+   font-size="9px"
+   dy="3"
+   id="tspan141">htf,in</tspan><tspan
+   dy="-3"
+   id="tspan142">(t)</tspan></text>
+        <text
+           x="712"
+           y="418"
+           id="text144">ṁ<tspan
+   font-size="9px"
+   dy="3"
+   id="tspan143">htf,in</tspan><tspan
+   dy="-3"
+   id="tspan144">(t)</tspan></text>
+        <text
+           x="712"
+           y="476"
+           id="text145">ΔT<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan167">htf,in</tspan>(t)</text>
+      </g>
+      <!-- recurrent hidden units -->
+      <g
+         fill="#4b96e0"
+         stroke="#004180"
+         stroke-width="1"
+         id="g150">
+        <circle
+           cx="834.47662"
+           cy="469.52338"
+           r="11.406314"
+           id="circle147"
+           style="stroke-width:1.14063" />
+      </g>
+      <g
+         fill="none"
+         stroke="#004180"
+         stroke-width="1.2"
+         marker-end="url(#a-nn)"
+         id="g155">
+        <path
+           d="m 838.5861,459.31242 c 3.84379,-6.56211 11.94544,-4.5775 12.98401,-0.15217 2.48434,10.58578 -6.78848,12.66238 -13.83544,12.77356"
+           id="path152"
+           sodipodi:nodetypes="csc"
+           style="stroke-linecap:butt;stroke-linejoin:miter;paint-order:normal" />
+      </g>
+      <g
+         fill="#4b96e0"
+         stroke="#004180"
+         stroke-width="1"
+         id="g150-1"
+         transform="translate(-0.32345031,-56.960453)">
+        <circle
+           cx="834.47662"
+           cy="469.52338"
+           r="11.406314"
+           id="circle147-7"
+           style="stroke-width:1.14063" />
+      </g>
+      <g
+         fill="none"
+         stroke="#004180"
+         stroke-width="1.2"
+         marker-end="url(#a-nn-4)"
+         id="g155-1"
+         style="marker-end:url(#a-nn-4)"
+         transform="translate(-0.32345031,-56.960453)">
+        <path
+           d="m 838.5861,459.31242 c 3.84379,-6.56211 11.94544,-4.5775 12.98401,-0.15217 2.48434,10.58578 -6.78848,12.66238 -13.83544,12.77356"
+           id="path152-1"
+           sodipodi:nodetypes="csc"
+           style="stroke-linecap:butt;stroke-linejoin:miter;marker-end:url(#a-nn-4);paint-order:normal" />
+      </g>
+      <!-- output -->
+      <ellipse
+         cx="1060"
+         cy="413"
+         rx="48"
+         ry="19"
+         fill="#9fdbfa"
+         stroke="#005bb1"
+         stroke-width="1"
+         id="ellipse155" />
+      <text
+         x="1060"
+         y="418"
+         font-family="'Times New Roman', serif"
+         font-style="italic"
+         font-size="15px"
+         fill="#004180"
+         text-anchor="middle"
+         id="text155">SoC(t)</text>
+    </g>
+    <text
+       x="648"
+       y="510"
+       class="body"
+       id="text156">GRU layers · SoC from measurable signals only</text>
+    <text
+       x="648"
+       y="530"
+       class="desc"
+       id="text157">used as the SoC estimator in operation</text>
+  </g>
+  <!-- ============ data/ ============ -->
+  <line
+     x1="300"
+     y1="610"
+     x2="300"
+     y2="578"
+     stroke="#546e7a"
+     stroke-width="2.4"
+     marker-end="url(#a-grey)"
+     id="line157" />
+  <rect
+     x="16"
+     y="610"
+     width="1168"
+     height="60"
+     rx="12"
+     fill="#f7f9fa"
+     stroke="#90a4ae"
+     stroke-width="1.4"
+     id="rect158" />
+  <text
+     x="30"
+     y="646"
+     id="text159"><tspan
+       class="folder"
+       id="tspan158">data/</tspan><tspan
+       class="section"
+       dx="12"
+       id="tspan159">INPUTS</tspan></text>
+  <text
+     x="680"
+     y="645"
+     class="body mid"
+     id="text165"><tspan
+   font-weight="700"
+   id="tspan160">geometry</tspan>   ·   <tspan
+   font-weight="700"
+   id="tspan161">material properties</tspan> (PCM, HTF, wall)   ·   <tspan
+   font-weight="700"
+   id="tspan162">operating conditions</tspan> T<tspan
+   font-size="9"
+   dy="2"
+   id="tspan163">in</tspan><tspan
+   dy="-2"
+   id="tspan164">(t), ṁ(t)</tspan>   ·   <tspan
+   font-weight="700"
+   id="tspan165">validation data</tspan> (Roman et al., 2024)</text>
+  <!-- main calls src -->
+  <line
+     x1="300"
+     y1="234"
+     x2="300"
+     y2="310"
+     stroke="#e65100"
+     stroke-width="2.4"
+     marker-end="url(#a-orange)"
+     id="line165" />
+  <text
+     x="310"
+     y="262"
+     class="lbl"
+     fill="#e65100"
+     id="text166">calls</text>
+  <line
+     x1="900"
+     y1="234"
+     x2="900"
+     y2="310"
+     stroke="#1565c0"
+     stroke-width="2.4"
+     marker-end="url(#a-blue)"
+     id="line166" />
+  <text
+     x="910"
+     y="262"
+     class="lbl"
+     fill="#1565c0"
+     id="text167">calls</text>
+  <g
+     fill="#4b96e0"
+     stroke="#004180"
+     stroke-width="1"
+     id="g150-1-1"
+     transform="translate(-0.17157701,-83.649595)"
+     style="display:inline">
+    <circle
+       cx="834.47662"
+       cy="469.52338"
+       r="11.406314"
+       id="circle147-7-6"
+       style="stroke-width:1.14063" />
+  </g>
+  <g
+     fill="none"
+     stroke="#004180"
+     stroke-width="1.2"
+     marker-end="url(#a-nn-4-3)"
+     id="g155-1-8"
+     style="display:inline;marker-end:url(#a-nn-4-3)"
+     transform="translate(-0.17157701,-83.649595)">
+    <path
+       d="m 838.5861,459.31242 c 3.84379,-6.56211 11.94544,-4.5775 12.98401,-0.15217 2.48434,10.58578 -6.78848,12.66238 -13.83544,12.77356"
+       id="path152-1-5"
+       sodipodi:nodetypes="csc"
+       style="stroke-linecap:butt;stroke-linejoin:miter;marker-end:url(#a-nn-4-3);paint-order:normal" />
+  </g>
+  <g
+     fill="#4b96e0"
+     stroke="#004180"
+     stroke-width="1"
+     id="g150-1-8"
+     transform="translate(95.875164,-84.602854)"
+     style="display:inline">
+    <circle
+       cx="834.47662"
+       cy="469.52338"
+       r="11.406314"
+       id="circle147-7-9"
+       style="stroke-width:1.14063" />
+  </g>
+  <g
+     fill="none"
+     stroke="#004180"
+     stroke-width="1.2"
+     marker-end="url(#a-nn-4-7)"
+     id="g155-1-2"
+     style="display:inline;marker-end:url(#a-nn-4-7)"
+     transform="translate(95.875164,-84.602854)">
+    <path
+       d="m 838.5861,459.31242 c 3.84379,-6.56211 11.94544,-4.5775 12.98401,-0.15217 2.48434,10.58578 -6.78848,12.66238 -13.83544,12.77356"
+       id="path152-1-7"
+       sodipodi:nodetypes="csc"
+       style="stroke-linecap:butt;stroke-linejoin:miter;marker-end:url(#a-nn-4-7);paint-order:normal" />
+  </g>
+  <g
+     fill="#4b96e0"
+     stroke="#004180"
+     stroke-width="1"
+     id="g150-1-3"
+     transform="translate(97.140846,-26.821796)"
+     style="display:inline">
+    <circle
+       cx="834.47662"
+       cy="469.52338"
+       r="11.406314"
+       id="circle147-7-1"
+       style="stroke-width:1.14063" />
+  </g>
+  <g
+     fill="none"
+     stroke="#004180"
+     stroke-width="1.2"
+     marker-end="url(#a-nn-4-9)"
+     id="g155-1-23"
+     style="display:inline;marker-end:url(#a-nn-4-9)"
+     transform="translate(97.140846,-26.821796)">
+    <path
+       d="m 838.5861,459.31242 c 3.84379,-6.56211 11.94544,-4.5775 12.98401,-0.15217 2.48434,10.58578 -6.78848,12.66238 -13.83544,12.77356"
+       id="path152-1-3"
+       sodipodi:nodetypes="csc"
+       style="stroke-linecap:butt;stroke-linejoin:miter;marker-end:url(#a-nn-4-9);paint-order:normal" />
+  </g>
+  <g
+     fill="#4b96e0"
+     stroke="#004180"
+     stroke-width="1"
+     id="g150-1-38"
+     transform="translate(96.094106,27.553357)"
+     style="display:inline">
+    <circle
+       cx="834.47662"
+       cy="469.52338"
+       r="11.406314"
+       id="circle147-7-7"
+       style="stroke-width:1.14063" />
+  </g>
+  <g
+     fill="none"
+     stroke="#004180"
+     stroke-width="1.2"
+     marker-end="url(#a-nn-4-4)"
+     id="g155-1-4"
+     style="display:inline;marker-end:url(#a-nn-4-4)"
+     transform="translate(96.094106,27.553357)">
+    <path
+       d="m 838.5861,459.31242 c 3.84379,-6.56211 11.94544,-4.5775 12.98401,-0.15217 2.48434,10.58578 -6.78848,12.66238 -13.83544,12.77356"
+       id="path152-1-2"
+       sodipodi:nodetypes="csc"
+       style="stroke-linecap:butt;stroke-linejoin:miter;marker-end:url(#a-nn-4-4);paint-order:normal" />
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+# Roman et al. (2024) test stand: aluminium PCM container wall.
+# Load with: WallParameters.from_YAML("data/validation/roman_2024_wall_parameters.yaml")
+
+k: 200.0

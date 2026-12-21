@@ -1,0 +1,7 @@
+# Roman et al. (2024) HTF: air at ~40 deg C.
+# Load with: HTFParameters.from_YAML("data/validation/roman_2024_htf_parameters.yaml")
+
+cp: 1005.0
+rho: 1.127
+k: 0.027
+mu: 1.9e-5

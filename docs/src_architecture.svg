@@ -1,0 +1,1996 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1600"
+   height="1390"
+   viewBox="0 0 1600 1390"
+   font-family="Segoe UI, Helvetica, Arial, sans-serif"
+   version="1.1"
+   id="svg190"
+   sodipodi:docname="src_architecture.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   inkscape:export-filename="src_architecture.png"
+   inkscape:export-xdpi="180"
+   inkscape:export-ydpi="180"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview190"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.44564171"
+     inkscape:cx="707.96784"
+     inkscape:cy="438.69323"
+     inkscape:window-width="1920"
+     inkscape:window-height="1094"
+     inkscape:window-x="2717"
+     inkscape:window-y="2256"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg190"
+     inkscape:export-bgcolor="#ffffffff" />
+  <style
+     id="style1">
+    .title { font-size: 26px; font-weight: 700; fill: #1f2933; }
+    .subtitle { font-size: 14px; fill: #52606d; }
+    .col-title { font-size: 20px; font-weight: 700; }
+    .col-note { font-size: 13px; font-weight: 400; fill: #52606d; }
+    .tab-t { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .step { font-size: 13.5px; font-weight: 700; fill: #1f2933; }
+    .card-title { font-family: Consolas, Menlo, monospace; font-size: 13.5px; font-weight: 700; fill: #1f2933; }
+    .name { font-family: Consolas, Menlo, monospace; font-size: 12.5px; font-weight: 700; fill: #1f2933; }
+    .code { font-family: Consolas, Menlo, monospace; font-size: 12px; fill: #1f2933; white-space: pre; }
+    .code-s { font-family: Consolas, Menlo, monospace; font-size: 11.5px; fill: #37474f; white-space: pre; }
+    .code-xs { font-family: Consolas, Menlo, monospace; font-size: 11px; fill: #37474f; white-space: pre; }
+    .iface { font-family: Consolas, Menlo, monospace; font-size: 11px; fill: #00695c; white-space: pre; }
+    .desc { font-size: 12px; fill: #52606d; }
+    .cycle { font-size: 12.5px; font-weight: 700; fill: #0d47a1; }
+    .section { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #8a96a3; }
+    .flow { font-size: 12.5px; font-weight: 600; font-style: italic; }
+    .flow-sub { font-size: 11.5px; font-style: italic; fill: #7b8794; }
+    .larr { font-size: 15px; fill: #78909c; }
+    .badge-c { fill: #37474f; }
+    .badge-t { font-size: 11.5px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+    .slot { fill: #1565c0; font-weight: 700; }
+    .num { fill: #1565c0; }
+    .phys { fill: #2e7d32; }
+    .teal { fill: #00796b; }
+    .muted { fill: #78909c; }
+  </style>
+  <defs
+     id="defs8">
+    <marker
+       id="a-green"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#2e7d32"
+         id="path1" />
+    </marker>
+    <marker
+       id="a-orange"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#e65100"
+         id="path2" />
+    </marker>
+    <marker
+       id="a-blue"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#1565c0"
+         id="path3" />
+    </marker>
+    <marker
+       id="a-teal"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#00796b"
+         id="path4" />
+    </marker>
+    <marker
+       id="a-dark"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#37474f"
+         id="path5" />
+    </marker>
+    <symbol
+       id="ico-folder"
+       viewBox="0 0 16 12">
+      <path
+         d="M1,2 Q1,1 2,1 H6 L7.6,2.6 H14 Q15,2.6 15,3.6 V10 Q15,11 14,11 H2 Q1,11 1,10 Z"
+         fill="currentColor"
+         id="path6" />
+    </symbol>
+    <symbol
+       id="ico-file"
+       viewBox="0 0 12 14">
+      <path
+         d="M1.5,1 H7.5 L10.5,4 V13 H1.5 Z"
+         fill="#ffffff"
+         stroke="currentColor"
+         stroke-width="1.4"
+         stroke-linejoin="round"
+         id="path7" />
+      <path
+         d="M7.5,1 V4 H10.5"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.4"
+         stroke-linejoin="round"
+         id="path8" />
+    </symbol>
+  </defs>
+  <rect
+     x="0.068401895"
+     y="0.00073820987"
+     width="1600"
+     height="1390"
+     fill="#ffffff"
+     id="background" />
+  <!-- ============ Title ============ -->
+  <text
+     x="30"
+     y="46"
+     class="title"
+     id="text8">src/ architecture</text>
+  <text
+     x="30"
+     y="72"
+     class="subtitle"
+     id="text11">model/ says <tspan
+   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Segoe UI', Helvetica, Arial, sans-serif;-inkscape-font-specification:'Segoe UI, Helvetica, Arial, sans-serif Bold';fill:#2e7d32;fill-opacity:1"
+   id="tspan191">what to solve</tspan>, numerics/ says <tspan
+   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Segoe UI', Helvetica, Arial, sans-serif;-inkscape-font-specification:'Segoe UI, Helvetica, Arial, sans-serif Bold';fill:#1565c0;fill-opacity:1"
+   id="tspan192">how</tspan><tspan
+   style="fill:#0044aa"
+   id="tspan193">,</tspan> LHTESModel <tspan
+   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Segoe UI', Helvetica, Arial, sans-serif;-inkscape-font-specification:'Segoe UI, Helvetica, Arial, sans-serif Bold';fill:#e65100;fill-opacity:1"
+   id="tspan195">plugs one into the other</tspan>, and Surrogate/ <tspan
+   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Segoe UI', Helvetica, Arial, sans-serif;-inkscape-font-specification:'Segoe UI, Helvetica, Arial, sans-serif Bold';fill:#00796b;fill-opacity:1"
+   id="tspan190">trains a GRU-based surrogate</tspan> from the simulations; Postprocessing/ writes every file and figure. Numbered badges follow a study script.</text>
+  <!-- ============ Study scripts band ============ -->
+  <rect
+     x="30"
+     y="86"
+     width="1540"
+     height="128"
+     rx="10"
+     fill="#eef1f3"
+     stroke="#455a64"
+     stroke-width="1.4"
+     id="rect11" />
+  <text
+     x="48"
+     y="112"
+     id="text13"><tspan
+       font-size="14"
+       font-weight="700"
+       fill="#263238"
+       id="tspan12">Study scripts</tspan><tspan
+       class="desc"
+       dx="12"
+       id="tspan13">main/*.py, e.g. validation.py, training_data_generation.py, surrogate_training.py</tspan></text>
+  <circle
+     cx="60"
+     cy="135"
+     r="12"
+     class="badge-c"
+     id="circle13" />
+  <text
+     x="60"
+     y="139.5"
+     class="badge-t"
+     font-size="13"
+     id="text14">1</text>
+  <text
+     x="80"
+     y="140"
+     class="step"
+     id="text15">Set up the case</text>
+  <text
+     x="80"
+     y="161"
+     class="code-s"
+     id="text16">pcm = pm.PCMParameters.from_YAML(...)   # same for htf, wall, geometry</text>
+  <text
+     x="80"
+     y="179"
+     class="code-s"
+     id="text17">physics = pm.EnthalpyFormulation(pcm); mesh = pm.UniformMeshPseudo2D(dx, dy)</text>
+  <text
+     x="80"
+     y="197"
+     class="code-s"
+     id="text18">cycles = generate_cycles(InputGenerationConfig())   # GRU inputs</text>
+  <line
+     x1="606"
+     y1="122"
+     x2="606"
+     y2="200"
+     stroke="#cfd8dc"
+     stroke-width="1.2"
+     id="line18" />
+  <circle
+     cx="632"
+     cy="135"
+     r="12"
+     class="badge-c"
+     id="circle18" />
+  <text
+     x="632"
+     y="139.5"
+     class="badge-t"
+     font-size="13"
+     id="text19">2</text>
+  <text
+     x="652"
+     y="140"
+     class="step"
+     id="text20">Run the model</text>
+  <text
+     x="652"
+     y="161"
+     class="code-s"
+     id="text21">model = pm.LHTESModel(geometry, physics, htf, wall, mesh, dt)</text>
+  <text
+     x="652"
+     y="179"
+     class="code-s"
+     id="text22">result = model.solve(T_pcm_0, total_time, pm.SystemOperatingConditions(...))</text>
+  <text
+     x="652"
+     y="197"
+     class="desc"
+     id="text23">one run per case, or one per input cycle for the GRU training data</text>
+  <line
+     x1="1106"
+     y1="122"
+     x2="1106"
+     y2="200"
+     stroke="#cfd8dc"
+     stroke-width="1.2"
+     id="line23" />
+  <circle
+     cx="1132"
+     cy="135"
+     r="12"
+     class="badge-c"
+     id="circle23" />
+  <text
+     x="1132"
+     y="139.5"
+     class="badge-t"
+     font-size="13"
+     id="text24">3</text>
+  <text
+     x="1152"
+     y="140"
+     class="step"
+     id="text25">Use the results</text>
+  <text
+     x="1152"
+     y="161"
+     class="code-s"
+     id="text26">save_soc_result(result, path), xy_plot(result.t, result.soc)</text>
+  <text
+     x="1152"
+     y="179"
+     class="code-s"
+     id="text27">datasets, stats = build_datasets(read_splits(data_dir), ...)</text>
+  <text
+     x="1152"
+     y="197"
+     class="code-s"
+     id="text28">train(GRUSurrogate, arch, datasets, loss_fn, config, path)</text>
+  <!-- ===================== src/PhysicsModel/ ===================== -->
+  <rect
+     x="30.004684"
+     y="250.00468"
+     width="1539.9906"
+     height="578.72247"
+     rx="11.999927"
+     fill="#f7f9fa"
+     stroke="#546e7a"
+     stroke-width="1.60937"
+     id="rect28" />
+  <rect
+     x="30"
+     y="226"
+     width="190"
+     height="26"
+     rx="6"
+     fill="#546e7a"
+     id="rect29" />
+  <use
+     href="#ico-folder"
+     x="42"
+     y="233"
+     width="16"
+     height="12"
+     style="color:#ffffff"
+     id="use29" />
+  <text
+     x="64"
+     y="244"
+     class="tab-t"
+     id="text29">src/PhysicsModel/</text>
+  <use
+     href="#ico-file"
+     x="48"
+     y="263"
+     width="11"
+     height="13"
+     style="color:#546e7a"
+     id="use30" />
+  <text
+     x="66"
+     y="274"
+     id="text32"><tspan
+       class="code"
+       id="tspan30">__init__.py</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan31">re-exports the public API:</tspan><tspan
+       class="code"
+       dx="6"
+       id="tspan32">import src.PhysicsModel as pm</tspan></text>
+  <!-- ===== model/ ===== -->
+  <rect
+     x="46"
+     y="288"
+     width="460"
+     height="518"
+     rx="10"
+     fill="#edf7ee"
+     stroke="#2e7d32"
+     stroke-width="1.6"
+     id="rect32" />
+  <use
+     href="#ico-folder"
+     x="62"
+     y="301"
+     width="17"
+     height="13"
+     style="color:#2e7d32"
+     id="use32" />
+  <text
+     x="86"
+     y="314"
+     id="text34"><tspan
+       class="col-title"
+       fill="#2e7d32"
+       id="tspan33">model/</tspan><tspan
+       class="col-note"
+       dx="10"
+       id="tspan34">what is solved · physics only</tspan></text>
+  <rect
+     x="60"
+     y="326"
+     width="432"
+     height="70"
+     rx="8"
+     fill="#ffffff"
+     stroke="#a5d6a7"
+     id="rect34" />
+  <use
+     href="#ico-folder"
+     x="74"
+     y="336"
+     width="14"
+     height="11"
+     style="color:#66bb6a"
+     id="use34" />
+  <text
+     x="94"
+     y="346"
+     class="card-title"
+     id="text35">Materials/</text>
+  <circle
+     cx="474"
+     cy="342"
+     r="10"
+     class="badge-c"
+     id="circle35" />
+  <text
+     x="474"
+     y="346"
+     class="badge-t"
+     id="text36">1</text>
+  <text
+     x="74"
+     y="367"
+     class="code"
+     id="text37">PCMParameters · HTFParameters · WallParameters</text>
+  <text
+     x="74"
+     y="385"
+     class="desc"
+     id="text38">property dataclasses, read with from_YAML()</text>
+  <rect
+     x="60"
+     y="404"
+     width="432"
+     height="86"
+     rx="8"
+     fill="#ffffff"
+     stroke="#a5d6a7"
+     id="rect38" />
+  <use
+     href="#ico-folder"
+     x="74"
+     y="414"
+     width="14"
+     height="11"
+     style="color:#66bb6a"
+     id="use38" />
+  <text
+     x="94"
+     y="424"
+     class="card-title"
+     id="text39">Domains/</text>
+  <circle
+     cx="474"
+     cy="420"
+     r="10"
+     class="badge-c"
+     id="circle39" />
+  <text
+     x="474"
+     y="424"
+     class="badge-t"
+     id="text40">1</text>
+  <text
+     x="74"
+     y="445"
+     class="code"
+     id="text41">FlatPlateGeometry · PillowPlateGeometry</text>
+  <text
+     x="74"
+     y="463"
+     class="desc"
+     id="text42">both implement Geometry (ABC): flow area, perimeters,</text>
+  <text
+     x="74"
+     y="480"
+     class="desc"
+     id="text43">PCM slab length, hydraulic diameter</text>
+  <rect
+     x="60"
+     y="498"
+     width="432"
+     height="296"
+     rx="8"
+     fill="#ffffff"
+     stroke="#a5d6a7"
+     id="rect47" />
+  <use
+     href="#ico-folder"
+     x="74"
+     y="508"
+     width="14"
+     height="11"
+     style="color:#66bb6a"
+     id="use47" />
+  <text
+     x="94"
+     y="518"
+     class="card-title"
+     id="text48">Submodels/</text>
+  <text
+     x="74"
+     y="546"
+     class="name"
+     id="text49">EnthalpyFormulation</text>
+  <circle
+     cx="474"
+     cy="541"
+     r="10"
+     class="badge-c"
+     id="circle49" />
+  <text
+     x="474"
+     y="545"
+     class="badge-t"
+     id="text50">1</text>
+  <text
+     x="74"
+     y="564"
+     class="desc"
+     id="text51">PCM closures: T(H), k(H), dT/dH, melt fraction, SoC</text>
+  <text
+     x="74"
+     y="602"
+     class="name"
+     id="text52">HTFChannel</text>
+  <text
+     x="74"
+     y="620"
+     class="desc"
+     id="text53">HTF energy balance  dT_f/dx = −λ(t) (T_f − T_wall)</text>
+  <text
+     x="74"
+     y="637"
+     class="desc"
+     id="text54">λ = h·P / (ṁ·c_p), h(ṁ) from heat_transfer_coefficient</text>
+  <text
+     x="74"
+     y="675"
+     class="name"
+     id="text45">heat_transfer_coefficient</text>
+  <text
+     x="74"
+     y="693"
+     class="desc"
+     id="text46">overall h(ṁ) of the convective wall: HTF convection from a</text>
+  <text
+     x="74"
+     y="710"
+     class="desc"
+     id="text47">Nusselt correlation, in series with conduction through the wall</text>
+  <text
+     x="74"
+     y="748"
+     class="name"
+     id="text55">SystemOperatingConditions</text>
+  <circle
+     cx="474"
+     cy="743"
+     r="10"
+     class="badge-c"
+     id="circle55" />
+  <text
+     x="474"
+     y="747"
+     class="badge-t"
+     id="text56">2</text>
+  <text
+     x="74"
+     y="766"
+     class="desc"
+     id="text57">T_in(t), ṁ(t) as constants, series or callables; T_cold/T_hot</text>
+  <!-- ===== orchestrator.py ===== -->
+  <rect
+     x="606"
+     y="360"
+     width="388"
+     height="380"
+     rx="12"
+     fill="#fff4e5"
+     stroke="#e65100"
+     stroke-width="2"
+     id="rect57" />
+  <use
+     href="#ico-file"
+     x="622"
+     y="376"
+     width="11"
+     height="13"
+     style="color:#e65100"
+     id="use57" />
+  <text
+     x="640"
+     y="387"
+     class="code"
+     fill="#6d4c41"
+     id="text58">orchestrator.py</text>
+  <circle
+     cx="972"
+     cy="382"
+     r="10"
+     class="badge-c"
+     id="circle58" />
+  <text
+     x="972"
+     y="386"
+     class="badge-t"
+     id="text59">2</text>
+  <text
+     x="622"
+     y="416"
+     font-family="Consolas, Menlo, monospace"
+     font-size="22"
+     font-weight="700"
+     fill="#e65100"
+     id="text60">LHTESModel</text>
+  <text
+     x="622"
+     y="438"
+     class="desc"
+     id="text61">wires the physics into the generic solver</text>
+  <line
+     x1="620"
+     y1="452"
+     x2="980"
+     y2="452"
+     stroke="#ffcc80"
+     id="line61" />
+  <text
+     x="622"
+     y="474"
+     class="section"
+     id="text62">PASSES 4 FUNCTIONS TO THE SOLVER</text>
+  <text
+     x="622"
+     y="498"
+     class="code slot"
+     id="text63">march_rhs</text>
+  <text
+     x="734"
+     y="498"
+     class="larr"
+     id="text64">←</text>
+  <text
+     x="754"
+     y="498"
+     class="desc phys"
+     id="text65">HTF energy balance (HTFChannel)</text>
+  <text
+     x="622"
+     y="520"
+     class="code slot"
+     id="text66">march_inlet</text>
+  <text
+     x="734"
+     y="520"
+     class="larr"
+     id="text67">←</text>
+  <text
+     x="754"
+     y="520"
+     class="desc phys"
+     id="text68">inlet temperature T_in(t)</text>
+  <text
+     x="622"
+     y="542"
+     class="code slot"
+     id="text69">line_rhs</text>
+  <text
+     x="734"
+     y="542"
+     class="larr"
+     id="text70">←</text>
+  <text
+     x="754"
+     y="542"
+     class="desc phys"
+     id="text71">PCM enthalpy equation, per slab</text>
+  <text
+     x="622"
+     y="564"
+     class="code slot"
+     id="text72">extract_coupling</text>
+  <text
+     x="734"
+     y="564"
+     class="larr"
+     id="text73">←</text>
+  <text
+     x="754"
+     y="564"
+     class="desc phys"
+     id="text74">PCM temperature at the wall</text>
+  <line
+     x1="620"
+     y1="584"
+     x2="980"
+     y2="584"
+     stroke="#ffcc80"
+     id="line74" />
+  <text
+     x="622"
+     y="606"
+     class="section"
+     id="text-bc0">SETS THE PCM BOUNDARY CONDITIONS</text>
+  <text
+     x="622"
+     y="630"
+     class="code num"
+     id="text-bc1">RobinBC</text>
+  <text
+     x="734"
+     y="630"
+     class="larr"
+     id="text-bc2">←</text>
+  <text
+     x="754"
+     y="630"
+     class="desc phys"
+     id="text-bc3">wall: q = h(ṁ)·(T_htf − T_wall)</text>
+  <text
+     x="622"
+     y="652"
+     class="code num"
+     id="text-bc4">SymmetryBC</text>
+  <text
+     x="734"
+     y="652"
+     class="larr"
+     id="text-bc5">←</text>
+  <text
+     x="754"
+     y="652"
+     class="desc phys"
+     id="text-bc6">mid-plane: q = 0 (symmetry)</text>
+  <line
+     x1="620"
+     y1="672"
+     x2="980"
+     y2="672"
+     stroke="#ffcc80"
+     id="line-bc" />
+  <text
+     x="622"
+     y="694"
+     class="section"
+     id="text75">RETURNS</text>
+  <text
+     x="622"
+     y="716"
+     id="text76"><tspan
+       class="code"
+       id="tspan75">SimulationResult</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan76">simulation_result.py: fields, SoC</tspan></text>
+  <!-- ===== numerics/ ===== -->
+  <rect
+     x="1094"
+     y="288"
+     width="460"
+     height="518"
+     rx="10"
+     fill="#eaf3fc"
+     stroke="#1565c0"
+     stroke-width="1.6"
+     id="rect76" />
+  <use
+     href="#ico-folder"
+     x="1110"
+     y="301"
+     width="17"
+     height="13"
+     style="color:#1565c0"
+     id="use76" />
+  <text
+     x="1134"
+     y="314"
+     id="text78"><tspan
+       class="col-title"
+       fill="#1565c0"
+       id="tspan77">numerics/</tspan><tspan
+       class="col-note"
+       dx="10"
+       id="tspan78">how it is solved · numerics only</tspan></text>
+  <rect
+     x="1108"
+     y="326"
+     width="432"
+     height="174"
+     rx="8"
+     fill="#ffffff"
+     stroke="#90caf9"
+     id="rect78" />
+  <use
+     href="#ico-folder"
+     x="1122"
+     y="336"
+     width="14"
+     height="11"
+     style="color:#64b5f6"
+     id="use78" />
+  <text
+     x="1142"
+     y="346"
+     class="card-title"
+     id="text79">Discretization/</text>
+  <text
+     x="1122"
+     y="370"
+     class="name"
+     id="text80">UniformMeshPseudo2D</text>
+  <circle
+     cx="1522"
+     cy="343"
+     r="10"
+     class="badge-c"
+     id="circle80" />
+  <text
+     x="1522"
+     y="347"
+     class="badge-t"
+     id="text81">1</text>
+  <text
+     x="1122"
+     y="387"
+     class="desc"
+     id="text82">Nx axial cells × Ny nodes across each PCM slab</text>
+  <text
+     x="1122"
+     y="412"
+     class="name"
+     id="text83">assemble_diffusion_system</text>
+  <text
+     x="1122"
+     y="429"
+     class="desc"
+     id="text84">finite-volume residual R(u) and its tridiagonal Jacobian</text>
+  <text
+     x="1122"
+     y="445"
+     class="desc"
+     id="text85">for du/dt = ∂/∂y (κ ∂φ/∂y); φ and κ arrive as functions</text>
+  <text
+     x="1122"
+     y="470"
+     class="name"
+     id="text86">RobinBC · NeumannBC · ZeroFluxBC (= SymmetryBC)</text>
+  <text
+     x="1122"
+     y="487"
+     class="desc"
+     id="text87">boundary stencils, applied inside the assembly</text>
+  <rect
+     x="1108"
+     y="508"
+     width="432"
+     height="286"
+     rx="8"
+     fill="#ffffff"
+     stroke="#90caf9"
+     id="rect87" />
+  <use
+     href="#ico-folder"
+     x="1122"
+     y="518"
+     width="14"
+     height="11"
+     style="color:#64b5f6"
+     id="use87" />
+  <text
+     x="1142"
+     y="528"
+     class="card-title"
+     id="text88">Solvers/</text>
+  <text
+     x="1122"
+     y="552"
+     id="text89"><tspan
+       class="name"
+       id="tspan88">CoupledSolver</tspan><tspan
+       class="desc"
+       dx="10"
+       id="tspan89">one staggered step t → t + dt</tspan></text>
+  <rect
+     x="1122"
+     y="564"
+     width="338"
+     height="44"
+     rx="6"
+     fill="#f5f9fe"
+     stroke="#64b5f6"
+     id="rect89" />
+  <text
+     x="1136"
+     y="583"
+     class="cycle"
+     id="text90">March the HTF along x (explicit)</text>
+  <text
+     x="1136"
+     y="600"
+     class="code-s"
+     id="text91">explicit_euler_march · <tspan
+   class="slot"
+   id="tspan90">march_rhs</tspan>, <tspan
+   class="slot"
+   id="tspan91">march_inlet</tspan></text>
+  <path
+     d="M1291,608 L1291,622"
+     stroke="#1565c0"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#a-blue)"
+     id="path91" />
+  <rect
+     x="1122"
+     y="624"
+     width="338"
+     height="44"
+     rx="6"
+     fill="#f5f9fe"
+     stroke="#64b5f6"
+     id="rect91" />
+  <text
+     x="1136"
+     y="643"
+     class="cycle"
+     id="text92">Solve every PCM slab (implicit)</text>
+  <text
+     x="1136"
+     y="660"
+     class="code-s"
+     id="text93">newton_solve, backward Euler · <tspan
+   class="slot"
+   id="tspan92">line_rhs</tspan></text>
+  <path
+     d="M1291,668 L1291,682"
+     stroke="#1565c0"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#a-blue)"
+     id="path93" />
+  <rect
+     x="1122"
+     y="684"
+     width="338"
+     height="44"
+     rx="6"
+     fill="#f5f9fe"
+     stroke="#64b5f6"
+     id="rect93" />
+  <text
+     x="1136"
+     y="703"
+     class="cycle"
+     id="text94">Feed the wall temperature back</text>
+  <text
+     x="1136"
+     y="720"
+     class="code-s"
+     id="text95"><tspan
+   class="slot"
+   id="tspan94">extract_coupling</tspan> → T_wall for next march</text>
+  <path
+     d="M1460,706 L1490,706 L1490,586 L1464,586"
+     stroke="#1565c0"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#a-blue)"
+     id="path95" />
+  <text
+     x="1498"
+     y="644"
+     class="desc"
+     font-style="italic"
+     id="text96">next</text>
+  <text
+     x="1498"
+     y="659"
+     class="desc"
+     font-style="italic"
+     id="text97">step</text>
+  <text
+     x="1122"
+     y="754"
+     id="text98"><tspan
+       class="name"
+       id="tspan97">solve_ode</tspan><tspan
+       class="desc"
+       dx="10"
+       id="tspan98">time loop, fixed or adaptive dt (step doubling);</tspan></text>
+  <text
+     x="1122"
+     y="772"
+     class="desc"
+     id="text99">keeps the state after every accepted step → the histories</text>
+  <!-- ===================== src/Surrogate/ ===================== -->
+  <rect
+     x="25.144423"
+     y="929.09271"
+     width="1156.1909"
+     height="336.5788"
+     rx="12.001981"
+     fill="#e6f4f1"
+     stroke="#00796b"
+     stroke-width="1.40914"
+     id="rect99" />
+  <rect
+     x="25.239853"
+     y="905.18817"
+     width="166"
+     height="26"
+     rx="6"
+     fill="#00796b"
+     id="rect100" />
+  <use
+     href="#ico-folder"
+     x="42"
+     y="863"
+     width="16"
+     height="12"
+     style="color:#ffffff"
+     id="use100"
+     transform="translate(-4.7601477,49.188193)" />
+  <text
+     x="59.239853"
+     y="923.18817"
+     class="tab-t"
+     id="text100">src/Surrogate/</text>
+  <!-- input_data_generation.py: the GRU input cycles -->
+  <rect
+     x="41.239853"
+     y="945.18817"
+     width="300"
+     height="282"
+     rx="8"
+     fill="#ffffff"
+     stroke="#80cbc4"
+     id="rect101" />
+  <use
+     href="#ico-file"
+     x="62"
+     y="906"
+     width="11"
+     height="13"
+     style="color:#00796b"
+     id="use101"
+     transform="translate(-4.7601477,49.188193)" />
+  <text
+     x="75.239853"
+     y="966.18817"
+     class="name"
+     id="text101">input_data_generation.py</text>
+  <circle
+     cx="323.23984"
+     cy="961.18817"
+     r="10"
+     class="badge-c"
+     id="circle101" />
+  <text
+     x="323.23984"
+     y="965.18817"
+     class="badge-t"
+     id="text102">1</text>
+  <text
+     x="57.239853"
+     y="990.18817"
+     id="text103"><tspan
+       class="name"
+       id="tspan102">generate_cycles()</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan103">→ for every cycle:</tspan></text>
+  <text
+     x="57.239853"
+     y="1008.1882"
+     class="desc"
+     id="text104">T_in(t), ṁ(t) and the initial T_pcm_0</text>
+  <line
+     x1="57.239853"
+     y1="1022.1882"
+     x2="325.23984"
+     y2="1022.1882"
+     stroke="#b2dfdb"
+     id="line104" />
+  <text
+     x="57.239853"
+     y="1044.1882"
+     id="text105"><tspan
+       class="section"
+       id="tspan104">IN DISTRIBUTION</tspan><tspan
+       class="desc"
+       dx="10"
+       id="tspan105">train · val · test_id</tspan></text>
+  <text
+     x="57.239853"
+     y="1064.1882"
+     class="code-xs"
+     id="text106">id_step</text>
+  <text
+     x="181.23985"
+     y="1064.1882"
+     class="desc"
+     id="text107">long steps across T_m</text>
+  <text
+     x="57.239853"
+     y="1082.1882"
+     class="code-xs"
+     id="text108">id_non_uniform_step</text>
+  <text
+     x="181.23985"
+     y="1082.1882"
+     class="desc"
+     id="text109">random levels and dwells</text>
+  <text
+     x="57.239853"
+     y="1100.1882"
+     class="code-xs"
+     id="text110">id_sensitive</text>
+  <text
+     x="181.23985"
+     y="1100.1882"
+     class="desc"
+     id="text111">in the sensitive region</text>
+  <text
+     x="57.239853"
+     y="1128.1882"
+     id="text112"><tspan
+       class="section"
+       id="tspan111">OUT OF DISTRIBUTION</tspan><tspan
+       class="desc"
+       dx="10"
+       id="tspan112">test_ood</tspan></text>
+  <text
+     x="57.239853"
+     y="1148.1882"
+     class="code-xs"
+     id="text113">ood_ramp</text>
+  <text
+     x="181.23985"
+     y="1148.1882"
+     class="desc"
+     id="text114">piecewise-linear ramps</text>
+  <text
+     x="57.239853"
+     y="1166.1882"
+     class="code-xs"
+     id="text115">ood_sine</text>
+  <text
+     x="181.23985"
+     y="1166.1882"
+     class="desc"
+     id="text116">sinusoid</text>
+  <line
+     x1="57.239853"
+     y1="1184.1882"
+     x2="325.23984"
+     y2="1184.1882"
+     stroke="#b2dfdb"
+     id="line116" />
+  <text
+     x="57.239853"
+     y="1208.1882"
+     id="text117"><tspan
+       class="name"
+       id="tspan116">Cycle</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan117">plain arrays; written by save_cycles()</tspan></text>
+  <!-- the three plug-ins of training.py -->
+  <rect
+     x="365.23984"
+     y="945.18817"
+     width="340"
+     height="110"
+     rx="8"
+     fill="#ffffff"
+     stroke="#80cbc4"
+     id="rect117" />
+  <use
+     href="#ico-file"
+     x="386"
+     y="906"
+     width="11"
+     height="13"
+     style="color:#00796b"
+     id="use117"
+     transform="translate(-4.7601477,49.188193)" />
+  <text
+     x="399.23984"
+     y="966.18817"
+     class="name"
+     id="text118">data_handling.py</text>
+  <circle
+     cx="687.23987"
+     cy="961.18817"
+     r="10"
+     class="badge-c"
+     id="circle118" />
+  <text
+     x="687.23987"
+     y="965.18817"
+     class="badge-t"
+     id="text119">3</text>
+  <text
+     x="381.23984"
+     y="990.18817"
+     id="text120"><tspan
+       class="name"
+       id="tspan119">build_datasets()</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan120">from read_splits() cycles</tspan></text>
+  <text
+     x="381.23984"
+     y="1008.1882"
+     class="desc"
+     id="text121">→ inputs x, initial state x0 (t = 0), targets y</text>
+  <text
+     x="381.23984"
+     y="1026.1882"
+     class="desc"
+     id="text122">z-scored with the train-split NormStats</text>
+  <text
+     x="381.23984"
+     y="1044.1882"
+     class="desc"
+     font-style="italic"
+     id="text123">derived columns, e.g. SoC from H (from the script)</text>
+  <rect
+     x="365.23984"
+     y="1065.1882"
+     width="340"
+     height="76"
+     rx="8"
+     fill="#ffffff"
+     stroke="#80cbc4"
+     id="rect123" />
+  <use
+     href="#ico-file"
+     x="386"
+     y="1026"
+     width="11"
+     height="13"
+     style="color:#00796b"
+     id="use123"
+     transform="translate(-4.7601477,49.188193)" />
+  <text
+     x="399.23984"
+     y="1086.1882"
+     class="name"
+     id="text124">gru_model.py</text>
+  <circle
+     cx="687.23987"
+     cy="1081.1882"
+     r="10"
+     class="badge-c"
+     id="circle124" />
+  <text
+     x="687.23987"
+     y="1085.1882"
+     class="badge-t"
+     id="text125">3</text>
+  <text
+     x="381.23984"
+     y="1109.1882"
+     class="name"
+     id="text126">GRUSurrogate</text>
+  <text
+     x="381.23984"
+     y="1127.1882"
+     class="desc"
+     id="text127">h0 = tanh(W·x0 + b), GRU over x, linear layer → y</text>
+  <rect
+     x="365.23984"
+     y="1151.1882"
+     width="340"
+     height="76"
+     rx="8"
+     fill="#ffffff"
+     stroke="#80cbc4"
+     id="rect127" />
+  <use
+     href="#ico-file"
+     x="386"
+     y="1112"
+     width="11"
+     height="13"
+     style="color:#00796b"
+     id="use127"
+     transform="translate(-4.7601477,49.188193)" />
+  <text
+     x="399.23984"
+     y="1172.1882"
+     class="name"
+     id="text128">loss_function.py</text>
+  <circle
+     cx="687.23987"
+     cy="1167.1882"
+     r="10"
+     class="badge-c"
+     id="circle128" />
+  <text
+     x="687.23987"
+     y="1171.1882"
+     class="badge-t"
+     id="text129">3</text>
+  <text
+     x="381.23984"
+     y="1195.1882"
+     id="text130"><tspan
+       class="name"
+       id="tspan129">MSEWithMonotonicity</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan130">MSE + λ · penalty:</tspan></text>
+  <text
+     x="381.23984"
+     y="1213.1882"
+     class="desc"
+     id="text131">SoC must rise while T_in &gt; T_m, fall while below</text>
+  <!-- training.py: the generic trainer -->
+  <rect
+     x="833.23987"
+     y="945.18817"
+     width="332"
+     height="282"
+     rx="10"
+     fill="#ffffff"
+     stroke="#00796b"
+     stroke-width="2"
+     id="rect131" />
+  <use
+     href="#ico-file"
+     x="854"
+     y="906"
+     width="11"
+     height="13"
+     style="color:#00796b"
+     id="use131"
+     transform="translate(-4.7601477,49.188193)" />
+  <text
+     x="867.23987"
+     y="966.18817"
+     class="name"
+     id="text132">training.py</text>
+  <circle
+     cx="1147.2399"
+     cy="961.18817"
+     r="10"
+     class="badge-c"
+     id="circle132" />
+  <text
+     x="1147.2399"
+     y="965.18817"
+     class="badge-t"
+     id="text133">3</text>
+  <text
+     x="849.23987"
+     y="989.18817"
+     class="desc teal"
+     font-weight="600"
+     font-style="italic"
+     id="text134">generic: trains any model on any loss</text>
+  <line
+     x1="847.23987"
+     y1="1003.1882"
+     x2="1151.2399"
+     y2="1003.1882"
+     stroke="#b2dfdb"
+     id="line134" />
+  <text
+     x="849.23987"
+     y="1027.1882"
+     class="name"
+     id="text135">TrainingConfig</text>
+  <text
+     x="849.23987"
+     y="1046.1882"
+     class="desc"
+     id="text136">batch size, learning rate, epochs, patience, seed</text>
+  <text
+     x="849.23987"
+     y="1074.1882"
+     class="name"
+     id="text137">train()</text>
+  <text
+     x="849.23987"
+     y="1093.1882"
+     class="desc"
+     id="text138">Adam + early stopping on the validation loss</text>
+  <text
+     x="849.23987"
+     y="1112.1882"
+     class="desc"
+     id="text139">→ best model saved as a .pt checkpoint</text>
+  <text
+     x="849.23987"
+     y="1140.1882"
+     class="name"
+     id="text140">load_model · predict</text>
+  <text
+     x="849.23987"
+     y="1159.1882"
+     class="desc"
+     id="text141">reload the checkpoint, predict every cycle</text>
+  <text
+     x="849.23987"
+     y="1178.1882"
+     class="desc"
+     id="text142">in physical units → predictions, references</text>
+  <!-- other files -->
+  <use
+     href="#ico-file"
+     x="48"
+     y="1289"
+     width="11"
+     height="13"
+     style="color:#00796b"
+     id="use143"
+     transform="translate(-0.79335796,-49.188192)" />
+  <text
+     x="65.206642"
+     y="1250.8119"
+     id="text144"><tspan
+       class="name"
+       id="tspan143">__init__.py</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan144">exports input_data_generation (NumPy only), so generating data does not load PyTorch</tspan></text>
+  <!-- ===================== src/Postprocessing/ ===================== -->
+  <rect
+     x="1290"
+     y="880"
+     width="280"
+     height="434"
+     rx="12"
+     fill="#f6ecf8"
+     stroke="#6a1b9a"
+     stroke-width="1.6"
+     id="rect146" />
+  <rect
+     x="1290"
+     y="856"
+     width="206"
+     height="26"
+     rx="6"
+     fill="#6a1b9a"
+     id="rect147" />
+  <use
+     href="#ico-folder"
+     x="1302"
+     y="863"
+     width="16"
+     height="12"
+     style="color:#ffffff"
+     id="use147" />
+  <text
+     x="1324"
+     y="874"
+     class="tab-t"
+     id="text147">src/Postprocessing/</text>
+  <rect
+     x="1306"
+     y="896"
+     width="248"
+     height="68"
+     rx="8"
+     fill="#ffffff"
+     stroke="#ce93d8"
+     id="rect-save-results" />
+  <use
+     href="#ico-file"
+     x="1320"
+     y="906"
+     width="11"
+     height="13"
+     style="color:#6a1b9a"
+     id="use-save-results-0" />
+  <text
+     x="1338"
+     y="917"
+     class="name"
+     id="name-save-results-0">save_results.py</text>
+  <circle
+     cx="1536"
+     cy="912"
+     r="10"
+     class="badge-c"
+     id="badge-c-save-results" />
+  <text
+     x="1536"
+     y="916"
+     class="badge-t"
+     id="badge-t-save-results">3</text>
+  <text
+     x="1320"
+     y="938"
+     class="desc"
+     id="desc-save-results-0">CSV of a SimulationResult (PCM field,</text>
+  <text
+     x="1320"
+     y="956"
+     class="desc"
+     id="desc-save-results-1">HTF, SoC), time series and sweeps</text>
+  <rect
+     x="1306"
+     y="970"
+     width="248"
+     height="86"
+     rx="8"
+     fill="#ffffff"
+     stroke="#ce93d8"
+     id="rect-cycle-io" />
+  <use
+     href="#ico-file"
+     x="1320"
+     y="980"
+     width="11"
+     height="13"
+     style="color:#6a1b9a"
+     id="use-cycle-io-0" />
+  <text
+     x="1338"
+     y="991"
+     class="name"
+     id="name-cycle-io-0">cycle_io.py</text>
+  <circle
+     cx="1536"
+     cy="986"
+     r="10"
+     class="badge-c"
+     id="badge-c-cycle-io" />
+  <text
+     x="1536"
+     y="990"
+     class="badge-t"
+     id="badge-t-cycle-io">1</text>
+  <text
+     x="1320"
+     y="1012"
+     class="desc"
+     id="desc-cycle-io-0">surrogate cycles: save_cycles,</text>
+  <text
+     x="1320"
+     y="1030"
+     class="desc"
+     id="desc-cycle-io-1">save_cycle_data, read_split(s),</text>
+  <text
+     x="1320"
+     y="1048"
+     class="desc"
+     id="desc-cycle-io-2">load_cycles; the CSV column contract</text>
+  <rect
+     x="1306"
+     y="1062"
+     width="248"
+     height="104"
+     rx="8"
+     fill="#ffffff"
+     stroke="#ce93d8"
+     id="rect-metrics" />
+  <use
+     href="#ico-file"
+     x="1320"
+     y="1072"
+     width="11"
+     height="13"
+     style="color:#6a1b9a"
+     id="use-metrics-0" />
+  <text
+     x="1338"
+     y="1083"
+     class="name"
+     id="name-metrics-0">performance_metrics.py</text>
+  <use
+     href="#ico-file"
+     x="1320"
+     y="1090"
+     width="11"
+     height="13"
+     style="color:#6a1b9a"
+     id="use-metrics-1" />
+  <text
+     x="1338"
+     y="1101"
+     class="name"
+     id="name-metrics-1">error_metrics.py</text>
+  <circle
+     cx="1536"
+     cy="1078"
+     r="10"
+     class="badge-c"
+     id="badge-c-metrics" />
+  <text
+     x="1536"
+     y="1082"
+     class="badge-t"
+     id="badge-t-metrics">3</text>
+  <text
+     x="1320"
+     y="1122"
+     class="desc"
+     id="desc-metrics-0">charging time: time_to_threshold;</text>
+  <text
+     x="1320"
+     y="1140"
+     class="desc"
+     id="desc-metrics-1">prediction vs reference: MAE, RMSE,</text>
+  <text
+     x="1320"
+     y="1158"
+     class="desc"
+     id="desc-metrics-2">max error, R², r_dir (compute_metrics)</text>
+  <rect
+     x="1306"
+     y="1172"
+     width="248"
+     height="104"
+     rx="8"
+     fill="#ffffff"
+     stroke="#ce93d8"
+     id="rect-plots" />
+  <use
+     href="#ico-file"
+     x="1320"
+     y="1182"
+     width="11"
+     height="13"
+     style="color:#6a1b9a"
+     id="use-plots-0" />
+  <text
+     x="1338"
+     y="1193"
+     class="name"
+     id="name-plots-0">xy_plot.py ·</text>
+  <text
+     x="1338"
+     y="1211"
+     class="name"
+     id="name-plots-1">heatmap_plot.py ·</text>
+  <text
+     x="1338"
+     y="1229"
+     class="name"
+     id="name-plots-2">contour_plot.py</text>
+  <circle
+     cx="1536"
+     cy="1188"
+     r="10"
+     class="badge-c"
+     id="badge-c-plots" />
+  <text
+     x="1536"
+     y="1192"
+     class="badge-t"
+     id="badge-t-plots">3</text>
+  <text
+     x="1320"
+     y="1250"
+     class="desc"
+     id="desc-plots-0">figures in one shared style</text>
+  <text
+     x="1320"
+     y="1268"
+     class="desc"
+     id="desc-plots-1">(style.py, helpers.py: save_figure)</text>
+  <use
+     href="#ico-file"
+     x="1308"
+     y="1289"
+     width="11"
+     height="13"
+     style="color:#6a1b9a"
+     id="use160" />
+  <text
+     x="1326"
+     y="1300"
+     id="text161"><tspan
+       class="name"
+       id="tspan160">__init__.py</tspan><tspan
+       class="desc"
+       dx="8"
+       id="tspan161">re-exports them</tspan></text>
+  <!-- ===================== Flows (drawn last, on top) ===================== -->
+  <path
+     d="M506,430 L602,430"
+     stroke="#2e7d32"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-green)"
+     id="path161" />
+  <text
+     x="554"
+     y="408"
+     class="flow"
+     fill="#2e7d32"
+     text-anchor="middle"
+     id="text162">physics</text>
+  <text
+     x="554"
+     y="423"
+     class="flow"
+     fill="#2e7d32"
+     text-anchor="middle"
+     id="text163">objects</text>
+  <path
+     d="M994,520 L1090,520"
+     stroke="#e65100"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-orange)"
+     id="path163" />
+  <text
+     x="1044"
+     y="498"
+     class="flow"
+     fill="#e65100"
+     text-anchor="middle"
+     id="text164">4 physics</text>
+  <text
+     x="1044"
+     y="513"
+     class="flow"
+     fill="#e65100"
+     text-anchor="middle"
+     id="text165">functions</text>
+  <text
+     x="1044"
+     y="538"
+     class="flow-sub"
+     text-anchor="middle"
+     id="text166">(callbacks)</text>
+  <path
+     d="M1094,610 L998,610"
+     stroke="#1565c0"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-blue)"
+     id="path166" />
+  <text
+     x="1046"
+     y="588"
+     class="flow"
+     fill="#1565c0"
+     text-anchor="middle"
+     id="text167">solution</text>
+  <text
+     x="1046"
+     y="603"
+     class="flow"
+     fill="#1565c0"
+     text-anchor="middle"
+     id="text168">over time</text>
+  <text
+     x="1046"
+     y="628"
+     class="flow-sub"
+     text-anchor="middle"
+     id="text169">(histories)</text>
+  <path
+     d="M 650,740 V 926.78131"
+     stroke="#e65100"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-orange)"
+     id="path169"
+     sodipodi:nodetypes="cc" />
+  <text
+     x="678.26868"
+     y="858.39227"
+     class="flow"
+     fill="#e65100"
+     id="text170">simulated cycles</text>
+  <text
+     x="664.80493"
+     y="875.51422"
+     class="flow"
+     fill="#e65100"
+     id="text171">= GRU training data</text>
+  <path
+     d="m 960,740 v 106 h 560 v 31.97528"
+     stroke="#e65100"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-orange)"
+     id="path171"
+     sodipodi:nodetypes="cccc" />
+  <text
+     x="1077.9133"
+     y="866.80627"
+     class="flow"
+     fill="#e65100"
+     id="text172">SimulationResult</text>
+  <path
+     d="M 262,929.09833 V 809.21977"
+     stroke="#00796b"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-teal)"
+     id="path173"
+     sodipodi:nodetypes="cc" />
+  <text
+     x="277.09369"
+     y="891.96838"
+     class="flow"
+     fill="#00796b"
+     id="text174">=T_in(t), ṁ(t), T_pcm_0 per cycle</text>
+  <text
+     x="275.98346"
+     y="875.78198"
+     class="flow"
+     fill="#00796b"
+     id="text174-9"
+     style="font-style:italic;font-weight:600;font-size:12.5px">inlet conditions (arrays)</text>
+  <!-- plug-ins → training.py -->
+  <path
+     d="m 705.23985,1000.1882 h 124"
+     stroke="#00796b"
+     stroke-width="2.2"
+     fill="none"
+     marker-end="url(#a-teal)"
+     id="path174" />
+  <text
+     x="767.23987"
+     y="992.18817"
+     class="flow"
+     fill="#00796b"
+     text-anchor="middle"
+     id="text175">datasets</text>
+  <text
+     x="767.23987"
+     y="1016.1882"
+     class="iface"
+     text-anchor="middle"
+     id="text176">items (x, x0, y)</text>
+  <path
+     d="m 705.23985,1103.1882 h 124"
+     stroke="#00796b"
+     stroke-width="2.2"
+     fill="none"
+     marker-end="url(#a-teal)"
+     id="path176" />
+  <text
+     x="767.23987"
+     y="1095.1882"
+     class="flow"
+     fill="#00796b"
+     text-anchor="middle"
+     id="text177">model class</text>
+  <text
+     x="767.23987"
+     y="1119.1882"
+     class="iface"
+     text-anchor="middle"
+     id="text178">model(x, x0) → y</text>
+  <path
+     d="m 705.23985,1189.1882 h 124"
+     stroke="#00796b"
+     stroke-width="2.2"
+     fill="none"
+     marker-end="url(#a-teal)"
+     id="path178" />
+  <text
+     x="767.23987"
+     y="1181.1882"
+     class="flow"
+     fill="#00796b"
+     text-anchor="middle"
+     id="text179">loss function</text>
+  <text
+     x="767.23987"
+     y="1205.1882"
+     class="iface"
+     text-anchor="middle"
+     id="text180">loss_fn(pred, y, x)</text>
+  <!-- surrogate results → Postprocessing (handed over in surrogate_training.py) -->
+  <path
+     d="M 1186.1467,1054 H 1286"
+     stroke="#00796b"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-teal)"
+     id="path180"
+     sodipodi:nodetypes="cc" />
+  <text
+     x="1238"
+     y="1032"
+     class="flow"
+     fill="#00796b"
+     text-anchor="middle"
+     id="text181">loss history,</text>
+  <text
+     x="1238"
+     y="1047"
+     class="flow"
+     fill="#00796b"
+     text-anchor="middle"
+     id="text182">predictions</text>
+  <text
+     x="1235.7561"
+     y="1070.8781"
+     class="flow-sub"
+     text-anchor="middle"
+     id="text183">(metrics, CSV)</text>
+  <text
+     x="1137.9133"
+     y="882.60913"
+     class="flow-sub"
+     text-anchor="middle"
+     id="text183-8"
+     style="font-style:italic;font-size:11.5px;fill:#7b8794">(arrays → CSV, figures)</text>
+  <text
+     x="724.84937"
+     y="890.6416"
+     class="flow-sub"
+     text-anchor="middle"
+     id="text183-8-2"
+     style="font-style:italic;font-size:11.5px;fill:#7b8794">(CSV via cycle_io.py)</text>
+  <!-- ===================== Legend ===================== -->
+  <use
+     href="#ico-folder"
+     x="30"
+     y="1334"
+     width="16"
+     height="12"
+     style="color:#78909c"
+     id="use183" />
+  <text
+     x="52"
+     y="1344"
+     class="desc"
+     id="text184">folder</text>
+  <use
+     href="#ico-file"
+     x="104"
+     y="1332"
+     width="11"
+     height="13"
+     style="color:#78909c"
+     id="use184" />
+  <text
+     x="122"
+     y="1344"
+     class="desc"
+     id="text185">file</text>
+  <circle
+     cx="176"
+     cy="1340"
+     r="9"
+     class="badge-c"
+     id="circle185" />
+  <text
+     x="176"
+     y="1344"
+     class="badge-t"
+     font-size="10.5"
+     id="text186">1</text>
+  <text
+     x="192"
+     y="1344"
+     class="desc"
+     id="text187">step of a study script, shown on what it creates or calls</text>
+  <path
+     d="m 504.36531,1340 h 40"
+     stroke="#37474f"
+     stroke-width="2.4"
+     fill="none"
+     marker-end="url(#a-dark)"
+     id="path187" />
+  <text
+     x="554.3653"
+     y="1344"
+     class="desc"
+     id="text188">what one part hands to another</text>
+  <text
+     x="30"
+     y="1372"
+     class="desc"
+     font-style="italic"
+     id="text190">src/PhysicsModel/ and src/Surrogate/ import no other src/ package; src/Postprocessing/ imports only src/constants.py and does every file read/write. The study scripts connect them, and simulated data travels as CSV files.</text>
+</svg>

@@ -1,0 +1,14 @@
+# Pillo Plate Geometry Parameters input.
+# Load with: PillowPlateGeometryParameters.from_YAML("data/pillow_plate_geometry.yaml")
+
+length: 1.0
+height: 0.8
+n_pcm_layers: 11
+spacing: 0.04
+plate_thickness: 0.001
+htf_gap: 0.008
+spot_diameter: 0.006
+pitch_transversal: 0.0670
+pitch_longitudinal: 0.0335
+feet_height: 0.03
+end_layer_thickness: 0.04  # PCM end layers in the volume correction, fixed whatever the spacing

@@ -1,0 +1,11 @@
+# Roman et al. (2024) test stand: flat-plate air/PCM store.
+# Ten vertical PCM slabs separated by nine 1 cm air gaps; the two outermost
+# faces look at the insulated duct wall and are taken as adiabatic.
+# Load with: FlatPlateGeometryParameters.from_YAML("data/validation/roman_2024_geometry.yaml")
+
+length: 0.5
+height: 0.3
+n_pcm_layers: 10
+spacing: 0.010  # PCM inside the container; conduction depth is half of this
+plate_thickness: 0.0015  # aluminium container wall
+htf_gap: 0.01
