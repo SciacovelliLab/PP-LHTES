@@ -5,8 +5,8 @@ thermal energy storage (PP-LHTES)** systems.
 
 This repository is part of the publication
 
-> **Integrated Dynamic and Neural Network Modelling for Design and State
-> Estimation of Pillow Plate Latent Heat Storage Systems**
+> K Zhmud, A Vecchi, A Sciacovelli, **Integrated Dynamic and Neural Network Modelling for Design and State
+> Estimation of Pillow Plate Latent Heat Storage Systems** , Journal of Energy Storage, 2026; https://doi.org/10.1016/j.est.2026.126304
 
 <p align="center">
   <img src="docs/figures/pillow_plate_system.png" alt="Pillow-plate latent heat storage: a bundle of pillow plates in a tank with PCM, the HTF loop and the plate geometry" width="60%">
